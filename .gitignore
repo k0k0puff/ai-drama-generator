@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.omc/
+out/
+refs/
+prompts/
+films/*/node_modules/
+films/*/out/
+films/*/.hyperframes/
+*.mp4
+*.webm
+*.mov
+.env
+.env.*

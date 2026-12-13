@@ -1,0 +1,81 @@
+{
+  "title": "Example Drama",
+  "duration": 25,
+  "fps": 30,
+  "shots": [
+    {
+      "id": "shot_01",
+      "startTime": 0,
+      "endTime": 5,
+      "description": "Wide establishing shot of a dark forest clearing at night",
+      "camera": {
+        "type": "static",
+        "position": [0, 2, 10],
+        "lookAt": [0, 0, 0]
+      },
+      "characters": [
+        { "id": "hero", "position": [0, 0, 0], "action": "idle" }
+      ],
+      "environment": "forest_clearing",
+      "notes": "Moonlight from above, misty ground"
+    },
+    {
+      "id": "shot_02",
+      "startTime": 5,
+      "endTime": 12,
+      "description": "Monster emerges from treeline, hero backs away",
+      "camera": {
+        "type": "dolly",
+        "from": [0, 2, 10],
+        "to": [0, 1.5, 7],
+        "lookAt": [0, 0, 0]
+      },
+      "characters": [
+        { "id": "hero", "position": [0, 0, 0], "action": "back_away", "moveTo": [-2, 0, 2] },
+        { "id": "monster", "position": [-8, 0, -5], "action": "approach", "moveTo": [-4, 0, -2] }
+      ],
+      "environment": "forest_clearing",
+      "notes": "Tension building, monster partially obscured"
+    },
+    {
+      "id": "shot_03",
+      "startTime": 12,
+      "endTime": 18,
+      "description": "Close-up on hero's face, fear and determination",
+      "camera": {
+        "type": "static",
+        "position": [0.5, 1.7, 2],
+        "lookAt": [0, 1.6, 0]
+      },
+      "characters": [
+        { "id": "hero", "position": [0, 0, 0], "action": "idle" }
+      ],
+      "environment": "forest_clearing",
+      "notes": "Dramatic lighting, moonlight on face"
+    },
+    {
+      "id": "shot_04",
+      "startTime": 18,
+      "endTime": 25,
+      "description": "Hero runs, monster pursues through forest",
+      "camera": {
+        "type": "tracking",
+        "follow": "hero",
+        "offset": [0, 1.5, 4]
+      },
+      "characters": [
+        { "id": "hero", "position": [-2, 0, 2], "action": "run", "moveTo": [5, 0, -8] },
+        { "id": "monster", "position": [-4, 0, -2], "action": "chase", "moveTo": [2, 0, -5] }
+      ],
+      "environment": "forest_clearing",
+      "notes": "Fast paced, handheld feel"
+    }
+  ],
+  "characters": {
+    "hero": { "color": 0x4488ff, "height": 1.8, "shape": "humanoid" },
+    "monster": { "color": 0x883322, "height": 2.5, "shape": "hulking" }
+  },
+  "environments": {
+    "forest_clearing": { "groundColor": 0x1a2a1a, "fogColor": 0x112211, "fogDensity": 0.05 }
+  }
+}
