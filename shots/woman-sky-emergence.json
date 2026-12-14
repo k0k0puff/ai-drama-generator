@@ -1,0 +1,52 @@
+{
+  "film": "woman-sky-emergence",
+  "duration_seconds": 10,
+  "setting": "Dense city street, daytime, overcast",
+  "characters": [
+    { "name": "Woman", "height_m": 1.7 }
+  ],
+  "shots": [
+    {
+      "shot": 1,
+      "start_s": 0,
+      "end_s": 3,
+      "duration_s": 3,
+      "lens_mm": 35,
+      "camera": "Locked off at street level, woman centred ~20 m away. Buildings fill both sides of frame.",
+      "action": "Woman walks toward camera. Deep rumble — she slows, looks left then right. Dust and grit kick up from the pavement."
+    },
+    {
+      "shot": 2,
+      "start_s": 3,
+      "end_s": 6,
+      "duration_s": 3,
+      "lens_mm": 50,
+      "camera": "Locked off at chest height, ~3 m from subject.",
+      "action": "Ground jolts. She staggers and catches herself. Her eyes track something rising fast above the roofline. Shadow sweeps across her face. She goes rigid."
+    },
+    {
+      "shot": 3,
+      "start_s": 6,
+      "end_s": 8,
+      "duration_s": 2,
+      "lens_mm": 85,
+      "camera": "Tight close-up, locked off at eye level.",
+      "action": "Her face fills the frame — eyes blown wide, jaw drops, lips part. Wind and debris whip her hair. She stares directly up and out of frame."
+    },
+    {
+      "shot": 4,
+      "start_s": 8,
+      "end_s": 10,
+      "duration_s": 2,
+      "lens_mm": 18,
+      "camera": "Ultra-wide, low angle (camera on the ground), tilted up. She stands foreground-left, full height. City towers behind her.",
+      "action": "She is tiny against the skyline. The enormous shape looms into the top of frame — just its base visible, dwarfing every building. She doesn't move. Hold."
+    }
+  ],
+  "non_grey_box_elements": [
+    "Dust, grit, and debris kicking up from street in Shot 1",
+    "Rolling shadow sweeping across her face in Shot 2",
+    "Facial expression (shock, terror) in Shot 3",
+    "Texture and nature of the emerging entity in Shot 4 — massive silhouette only"
+  ]
+}

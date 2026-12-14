@@ -77,6 +77,14 @@ One person as the scale ruler. No storyboard needed — the grey box is the stor
 **Output:** `films/[film-name]/out/[film-name].mp4`
 **Template:** `templates/step2-greybox.md`
 
+**Detail standard (required):** "Grey box" means recognisable 3D shapes, NOT literal boxes.
+- Characters: skin-tone face with eyes/mouth/hair, coloured clothing (jacket ≠ pants), hands, shoes
+- Creatures: multi-sphere organic body, cylinder limbs with claw spikes, glowing emissive eyes, surface bumps
+- Buildings: window grids on facades (PlaneGeometry tiles, blue-grey glass colour)
+- Vehicles: cabin + chassis + 4 cylinder wheels + windshield glass
+- Street: sidewalks, road markings, street lights (pole + lamp with emissive), parked cars in varied colours
+See `templates/step2-greybox.md` → "Detail standard" section for exact geometry patterns.
+
 Do not move to Step 3 until every shot reads correctly.
 
 ---
