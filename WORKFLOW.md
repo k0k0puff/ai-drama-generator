@@ -1,6 +1,6 @@
 # AI Drama Generator — Workflow
 
-Three.js grey box → Higgsfield references → HappyWan video generation.
+Three.js grey box → Higgsfield references → Kling video generation.
 All steps run through Claude chat. Browser opens only to review footage.
 
 ---
@@ -12,35 +12,39 @@ All steps run through Claude chat. Browser opens only to review footage.
 | Three.js | 3D scene rendering inside HyperFrames | ✓ installed |
 | HyperFrames | Renders HTML compositions to MP4 | ✓ installed |
 | FFmpeg | Post-production splicing and grading | ✓ installed |
-| Higgsfield MCP | Image gen (references) + video gen (HappyWan) | ⚠ connect at higgsfield.ai |
+| Higgsfield MCP | Image gen (references) only | ⚠ connect at higgsfield.ai |
+| Kling MCP | Video generation (shot by shot) | ✓ connected (MCP v1.3.6) |
 
 ---
 
 ## Directory structure
 
 ```
-films/                          ← one HyperFrames project per film
-  greybox-template/             ← blank template (copy this for each new film)
-  [film-name]/                  ← npx hyperframes init films/[film-name]
-    index.html                  ← Three.js scene (Claude writes this)
-    NOTES.md                    ← Claude's build notes
-    out/[film-name].mp4         ← rendered grey box
+projects/                              ← one folder per project
+  _template/                          ← copy this when starting a new project
+    session-01/                       ← one folder per video session
+      greybox/                        ← HyperFrames + Three.js scene lives here
+        index.html
+        NOTES.md
+        out/[session-name].mp4        ← rendered grey box
+      refs/                           ← Higgsfield reference images + .txt prompts
+        [character]-sheet.jpg
+        [location]-[shot].jpg
+      renders/                        ← Kling shot renders (draft + final per shot)
+        shot-01-draft.mp4
+        shot-01-final.mp4
+      prompts/                        ← Kling generation prompts
+        [session-name]-kling.txt
+      shots/                          ← shot list JSON
+        [session-name].json
+      out/                            ← final spliced + post-processed video
+        [session-name]-draft-480p.mp4
+        [session-name]-final-1080p.mp4
 
-shots/                          ← shot list JSON files
-  example-shot-list.json
+films/
+  greybox-template/                   ← HyperFrames base template (do not edit)
 
-refs/                           ← Higgsfield reference images
-  [character]-sheet.jpg
-  [location]-[shot].jpg
-
-prompts/                        ← HappyWan generation prompts
-  [film-name]-happywan.txt
-
-out/                            ← final Higgsfield video renders
-  [film-name]-draft-480p.mp4
-  [film-name]-final-1080p.mp4
-
-templates/                      ← prompt templates for each step
+templates/                            ← prompt templates for each step
   step1-shot-list.md
   step2-greybox.md
   step3-references.md
@@ -55,7 +59,7 @@ templates/                      ← prompt templates for each step
 ### Step 1 — Shot List
 **You say:** your film idea (length, place, characters with real sizes, what happens)
 **I do:** write the shot list as a table (shot #, time, camera, action)
-**Output:** `shots/[film-name].json`
+**Output:** `projects/[project-name]/[session-name]/shots/[session-name].json`
 **Template:** `templates/step1-shot-list.md`
 
 Rules: camera only where a real crew could stand. Show huge things in parts.
@@ -66,15 +70,15 @@ One person as the scale ruler. No storyboard needed — the grey box is the stor
 ### Step 2 — Grey Box
 **You say:** ready to build the grey box
 **I do:**
-1. `npx hyperframes init films/[film-name] --example blank --non-interactive`
-2. Write Three.js scene into `films/[film-name]/index.html`
+1. `npx hyperframes init projects/[project-name]/[session-name]/greybox --example blank --non-interactive`
+2. Write Three.js scene into `projects/[project-name]/[session-name]/greybox/index.html`
 3. Run `npx hyperframes check` and fix all errors
 4. Take snapshots at every shot boundary
 5. Run `npm run render` to produce the MP4
 6. Hand back frame sheet (one frame per shot) + NOTES.md
 
-**You do:** review in browser (`npm run dev` inside the film folder), request changes
-**Output:** `films/[film-name]/out/[film-name].mp4`
+**You do:** review in browser (`npm run dev` inside the greybox folder), request changes
+**Output:** `projects/[project-name]/[session-name]/greybox/out/[session-name].mp4`
 **Template:** `templates/step2-greybox.md`
 
 **Detail standard (required):** "Grey box" means recognisable 3D shapes, NOT literal boxes.
@@ -96,7 +100,7 @@ Do not move to Step 3 until every shot reads correctly.
 - One empty location photo per unique camera position (no characters)
 - Quoted credit cost before each image, one at a time
 
-**Output:** `refs/` folder, each image with its prompt in a `.txt` beside it
+**Output:** `projects/[project-name]/[session-name]/refs/` folder, each image with its prompt in a `.txt` beside it
 **Template:** `templates/step3-references.md`
 
 Rules: plain photo style (underexposed, low contrast, slightly soft). No "cinematic".
@@ -104,53 +108,62 @@ One light source only. Never paint over grey box frames.
 
 ---
 
-### Step 4 — HappyWan Prompt
+### Step 4 — Kling Prompt
 **You say:** ready to build the prompt
-**I do:** synthesise grey box video + all reference images into one structured prompt
-(~11,000 characters): [GOAL] → [REFERENCES] → [CONTINUITY] → [SHOTS] →
-[VISUAL STYLE] → [AUDIO] → [EXCLUSIONS] → [CONSISTENCY]
+**I do:** write one Kling prompt per shot from the grey box + reference images:
+- Positive prompt (what happens, concise)
+- Negative prompt (what to avoid)
+- Camera motion keyword (pan/zoom/tilt/static)
+- Which reference image to use
+- Duration (5s or 10s)
 
-**Output:** `prompts/[film-name]-happywan.txt`
+**Kling MCP tool:** `image_to_video` — default model `kling-video-v4_0`
+- Use `omni_ref_video` (model `kling-video-v4_0`) for shots needing both a character sheet AND a location ref simultaneously
+
+**Output:** `projects/[project-name]/[session-name]/prompts/[session-name]-kling.txt`
 **Template:** `templates/step4-happywan-prompt.md`
 
-Upload everything to Higgsfield and quote the 480p draft cost. Wait for your OK.
+Quote the draft cost (5s clips × number of shots). Wait for your OK.
 
 ---
 
 ### Step 5 — Render & Fix
-**You say:** go on 480p / go on 1080p
+**You say:** go on draft / go on final
 **I do:**
-- 480p draft via Higgsfield MCP (~25 credits, ~10 min)
+- Draft: generate each shot via `image_to_video` (`kling-video-v4_0`), save to `renders/`, splice with ffmpeg
 - Frame check: one frame per shot vs grey box, flag any broken shots
 - Propose fix per broken shot (reprompt / new reference / grey box change)
-- 1080p final after your approval (~100 credits, ~50 min)
+- Final: upscale approved shots via `draft_to_final_video` (`kling-video-v4_5_preview`), splice and post-process
 - Post-process: crop black bars, add film grain, colour grade via ffmpeg
 
-**Output:** `out/[film-name]-final-1080p.mp4`
+**Output:** `projects/[project-name]/[session-name]/out/[session-name]-final.mp4`
 **Template:** `templates/step5-render-fix.md`
 
-Always run 480p first. HappyWan accepts up to 50 reference images + 10 reference videos.
+Always run draft first. Each shot is generated independently and spliced — broken shots can be regenerated without redoing the whole film.
 
 ---
 
-## Render commands (from inside the film folder)
+## Render commands (from inside the greybox folder)
 
 ```bash
+# From projects/[project-name]/[session-name]/greybox/
 npm run dev                            # live preview in browser
 npx hyperframes snapshot --at 1,5,10  # check frames without full render
 npx hyperframes check                  # lint before rendering
 npm run render                         # render to MP4
 ```
 
-## Post-production (ffmpeg, from project root)
+## Post-production (ffmpeg, from session folder)
 
 ```bash
+# From projects/[project-name]/[session-name]/
+
 # Crop black bars
-ffmpeg -i out/film.mp4 -vf "crop=1920:816:0:132" out/film-cropped.mp4
+ffmpeg -i out/session.mp4 -vf "crop=1920:816:0:132" out/session-cropped.mp4
 
 # Add film grain
-ffmpeg -i out/film.mp4 -vf "noise=alls=8:allf=t" out/film-grain.mp4
+ffmpeg -i out/session.mp4 -vf "noise=alls=8:allf=t" out/session-grain.mp4
 
 # Splice a fixed shot into the main video
-ffmpeg -i out/film.mp4 -i out/shot-fix.mp4 -filter_complex "[0:v]trim=0:12,setpts=PTS-STARTPTS[a];[1:v]setpts=PTS-STARTPTS[b];[0:v]trim=14:end,setpts=PTS-STARTPTS[c];[a][b][c]concat=n=3:v=1[out]" -map "[out]" out/film-fixed.mp4
+ffmpeg -i out/session.mp4 -i renders/shot-fix.mp4 -filter_complex "[0:v]trim=0:12,setpts=PTS-STARTPTS[a];[1:v]setpts=PTS-STARTPTS[b];[0:v]trim=14:end,setpts=PTS-STARTPTS[c];[a][b][c]concat=n=3:v=1[out]" -map "[out]" out/session-fixed.mp4
 ```
