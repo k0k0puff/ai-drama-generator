@@ -82,12 +82,14 @@ One person as the scale ruler. No storyboard needed — the grey box is the stor
 **Template:** `templates/step2-greybox.md`
 
 **Detail standard (required):** "Grey box" means recognisable 3D shapes, NOT literal boxes.
-- Characters: skin-tone face with eyes/mouth/hair, coloured clothing (jacket ≠ pants), hands, shoes
+- Characters: use `makeCharacter(config)` with full joint hierarchy — hips→spine→shoulders→elbows→wrists + hips→knees→ankles. Sculpted skull (oval sphere + jaw group + brow boxes). Mouth expressions: neutral/smile/frown/shocked. Skin-tone head/hands, distinct top/bottom clothing colours, collar, sleeve ends. Set `head.rotation` deliberately for body language every shot.
 - Creatures: multi-sphere organic body, cylinder limbs with claw spikes, glowing emissive eyes, surface bumps
 - Buildings: window grids on facades (PlaneGeometry tiles, blue-grey glass colour)
 - Vehicles: cabin + chassis + 4 cylinder wheels + windshield glass
 - Street: sidewalks, road markings, street lights (pole + lamp with emissive), parked cars in varied colours
-See `templates/step2-greybox.md` → "Detail standard" section for exact geometry patterns.
+- Drama props: use helper functions — `makeCandle` (emissive flame), `makeTable` (top + 4 cylinder legs), `makeChair` (seat + back + 4 legs), `makeDoor` (panel + handle, `hingeSide` ±1), `makeBed` (mattress + pillow + headboard), `makeFloorLamp` (pole + open-cone shade), `makeStairs` (step boxes), `makeCup` (open cylinder). Every prop must read as its real object without explanation.
+- Positioning: place characters in RESULT state (not mid-action), minimum 0.1 m clearance from all props calculated with named constants (never by eye), mandatory `npx hyperframes snapshot` check at every shot boundary before proceeding.
+See `templates/step2-greybox.md` → "Detail standard", "Props & set dressing", and "Character & object positioning" sections for exact geometry patterns and formulas.
 
 Do not move to Step 3 until every shot reads correctly.
 
