@@ -1,0 +1,62 @@
+{
+  "project": "doctor-in-time",
+  "session": "session-01",
+  "length_seconds": 30,
+  "setting": "Princess's bedroom, ancient Chinese palace, cloudy day",
+  "characters": [
+    { "name": "Doctor", "height_m": 1.75, "description": "Chinese court robes" },
+    { "name": "Princess", "height_m": 1.62, "description": "Sitting on bed, flushed, glowing" },
+    { "name": "Maid 1", "height_m": 1.6, "description": "Opens/holds left door" },
+    { "name": "Maid 2", "height_m": 1.6, "description": "Opens/holds right door" },
+    { "name": "Guard 1", "height_m": 1.85, "description": "Armour, flanks doctor left in corridor" },
+    { "name": "Guard 2", "height_m": 1.85, "description": "Armour, flanks doctor right in corridor" }
+  ],
+  "shots": [
+    {
+      "shot": "01",
+      "start_s": 0,
+      "end_s": 6,
+      "duration_s": 6,
+      "camera": "Inside bedroom, locked off, 35mm, low-mid height",
+      "action": "The two bedroom doors swing open from outside. Two maids step back to either side. The doctor is revealed standing in the doorway. Two royal guards flank him in the corridor behind."
+    },
+    {
+      "shot": "02",
+      "start_s": 6,
+      "end_s": 11,
+      "duration_s": 5,
+      "camera": "Outside doorway, handheld very slight push, 85mm portrait",
+      "action": "Close-up on the doctor's face. His eyes widen — visibly surprised. Light from inside the room catches his face."
+    },
+    {
+      "shot": "03",
+      "start_s": 11,
+      "end_s": 19,
+      "duration_s": 8,
+      "camera": "Doctor's POV, slow push in from doorway, 50mm",
+      "action": "The princess sits upright on her bed. Her face is flushed. A soft glow radiates from her body and spreads to the room, brightening walls and curtains."
+    },
+    {
+      "shot": "04",
+      "start_s": 19,
+      "end_s": 24,
+      "duration_s": 5,
+      "camera": "Inside room, medium shot facing doorway, 50mm, locked off",
+      "action": "Back on the doctor in the doorway. He holds still, one foot half-raised — a visible hesitation. Guards and maids hold position behind him."
+    },
+    {
+      "shot": "05",
+      "start_s": 24,
+      "end_s": 30,
+      "duration_s": 6,
+      "camera": "Inside room, slow track back as doctor enters, 35mm",
+      "action": "The doctor walks steadily into the room. Camera pulls back gently ahead of him. Doors remain open behind."
+    }
+  ],
+  "grey_box_cannot_show": [
+    "Glow emanating from princess — use emissive material + bloom in grey box",
+    "Flushed skin tone on princess face",
+    "Ornate carved wood and silk textile palace detail",
+    "Embroidery and fabric drape on doctor robes and guard armour"
+  ]
+}

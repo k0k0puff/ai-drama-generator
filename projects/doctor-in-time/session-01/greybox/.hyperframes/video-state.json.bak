@@ -1,0 +1,3463 @@
+{
+  "version": 1,
+  "historyId": "e146367c-eb62-4606-9dc8-b6ae70accec4",
+  "currentRevision": "16c04e7d-235c-4766-b306-56b012bf5696",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00",
+      "content": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\41\\41f39587f3f57f27b0752585b841600d7536c80ec39fe29d3c5bd2c051fe8d00"
+    },
+    "CLAUDE.md": {
+      "hash": "a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812",
+      "content": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\a5\\a51de3a9cf393a2a2b9b1912982cca014ca8f01a6e957fdb073ef1c2a9ade812"
+    },
+    "hyperframes.json": {
+      "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
+      "content": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\53\\53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
+    },
+    "index.html": {
+      "hash": "61d2db2420c97efd4a423b6e4ca878d96196101bb7ff69b596bf39bdd4d0f586",
+      "content": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\61\\61d2db2420c97efd4a423b6e4ca878d96196101bb7ff69b596bf39bdd4d0f586"
+    },
+    "meta.json": {
+      "hash": "f0dcdc48cc4576303eec4058a529aba4e99dfd3b5c812d0bb7f7f9fcf00d24a8",
+      "content": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\f0\\f0dcdc48cc4576303eec4058a529aba4e99dfd3b5c812d0bb7f7f9fcf00d24a8"
+    },
+    "package.json": {
+      "hash": "0e7b56e6cd6a3d4e0256b177439fa843c6030f08f29c99b3a3e20b71dae2a16b",
+      "content": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\0e\\0e7b56e6cd6a3d4e0256b177439fa843c6030f08f29c99b3a3e20b71dae2a16b"
+    },
+    "NOTES.md": {
+      "hash": "58918f3a8b50c0201026b9488d5c5b8ecf49520a5f168f628ac21887fdeae556",
+      "content": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\58\\58918f3a8b50c0201026b9488d5c5b8ecf49520a5f168f628ac21887fdeae556"
+    }
+  },
+  "revisions": {
+    "593dd63f-773d-435a-84db-cb40d7b9d537": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797326886030,
+      "endedAt": 1797326886031,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\27\\271cb6ea96773905da2a014e2d9795a4252eca2df4faa683d95c64c22714ba37",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\a4\\a407e82e8d9591f1774dd76be01deae1d0432ea6d5e321d84fd53d7ea6164f88"
+        }
+      }
+    },
+    "8276128c-e20c-4045-9b0f-a9c44e8dcf76": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797327254200,
+      "endedAt": 1797327254202,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\a4\\a407e82e8d9591f1774dd76be01deae1d0432ea6d5e321d84fd53d7ea6164f88",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\9e\\9e326da4f47a4f7fe16e52639f90d97309cc26fa0cb16a8c3d894834c12991c0"
+        }
+      }
+    },
+    "449f430c-ced2-4a38-b2e3-e7023c106774": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797327354883,
+      "endedAt": 1797327354885,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\9e\\9e326da4f47a4f7fe16e52639f90d97309cc26fa0cb16a8c3d894834c12991c0",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\54\\54ac6526bd59f033fd384a549f772998a39b3e3e3eaa7f0eaec7d22bd9c72e25"
+        }
+      }
+    },
+    "222d716c-3c1a-47a1-a751-0be3187216b4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797327473090,
+      "endedAt": 1797327473092,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\54\\54ac6526bd59f033fd384a549f772998a39b3e3e3eaa7f0eaec7d22bd9c72e25",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\e7\\e719aa3d0e8e9e43c45e5e86d66cdbad41f0f66336e29ebd4b334011975abcbc"
+        }
+      }
+    },
+    "bbbec4e2-f683-45eb-9f21-8bd8562e03b4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797327528638,
+      "endedAt": 1797327528639,
+      "files": {
+        "NOTES.md": {
+          "before": null,
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\b8\\b820bf121d8a50a39ef1f95906caa3ebbc1f121f3f08a29e3be18610dd6d20f2"
+        }
+      }
+    },
+    "320ec2c7-b1a2-450a-a710-19aa7cbc6e88": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797329993477,
+      "endedAt": 1797329995855,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\e7\\e719aa3d0e8e9e43c45e5e86d66cdbad41f0f66336e29ebd4b334011975abcbc",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\e0\\e0c84dd0436c332b445940cc9f97c1580cceda966970e65ac5c55f2e708dd2ec"
+        }
+      }
+    },
+    "ac6980c7-1d2d-4dae-818e-f95613426c93": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330881376,
+      "endedAt": 1797330883385,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\e0\\e0c84dd0436c332b445940cc9f97c1580cceda966970e65ac5c55f2e708dd2ec",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\9f\\9fa029a647fce1ecec7517762f89d56bb3dd3cde73930786e78847d1f7a583e6"
+        }
+      }
+    },
+    "a1ee877c-e7a2-4ccf-9f92-3da2340cc265": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330886188,
+      "endedAt": 1797330888193,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\9f\\9fa029a647fce1ecec7517762f89d56bb3dd3cde73930786e78847d1f7a583e6",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\13\\13abd02e5f808e82f904bb86cf58df5ee1b8c76de969a1478bfbff519f7e0514"
+        }
+      }
+    },
+    "3f78c53d-bfbe-4ab5-9e70-2350f11012ea": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330890707,
+      "endedAt": 1797330892721,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\13\\13abd02e5f808e82f904bb86cf58df5ee1b8c76de969a1478bfbff519f7e0514",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\a5\\a535622e54c706f57d8df83c668b69ca99aa8c383ae328be801bae19ee3aa759"
+        }
+      }
+    },
+    "86a51ada-1da6-44dc-8fff-5c6e6a2bfc0b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330901687,
+      "endedAt": 1797330903691,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\a5\\a535622e54c706f57d8df83c668b69ca99aa8c383ae328be801bae19ee3aa759",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\bb\\bbfcbda6accec275f07706ab4152efa79e297c28ce2a2f9eed48001eebc30850"
+        }
+      }
+    },
+    "4569ac9a-2a0f-4a75-806e-978e4ec349b6": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330909463,
+      "endedAt": 1797330911465,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\bb\\bbfcbda6accec275f07706ab4152efa79e297c28ce2a2f9eed48001eebc30850",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\15\\1580b0769f0f903bce6ede65523cf7c64459d02aaeec40c00d062abc77b6beb6"
+        }
+      }
+    },
+    "25ce741a-5c89-4dc7-8022-0b2fe4ac842b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330914100,
+      "endedAt": 1797330916114,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\15\\1580b0769f0f903bce6ede65523cf7c64459d02aaeec40c00d062abc77b6beb6",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\d3\\d36e95bff08a740f65347d2d4922260406a772f78ef21b2af019fed1247bbada"
+        }
+      }
+    },
+    "b0a9206a-7f3b-4a6f-8e88-1117933aa9f4": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330922066,
+      "endedAt": 1797330924081,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\d3\\d36e95bff08a740f65347d2d4922260406a772f78ef21b2af019fed1247bbada",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\7f\\7fbd94c062c3bdf4150ab5154c6aadd25bbf80644e8f6c540c12a12b5ad032e8"
+        }
+      }
+    },
+    "322a1765-2753-48e0-bacc-2f67df51ea69": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330928468,
+      "endedAt": 1797330930481,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\7f\\7fbd94c062c3bdf4150ab5154c6aadd25bbf80644e8f6c540c12a12b5ad032e8",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\2d\\2d8e03372306fc2a8b643da5d52deb6f718e763638cf94743b8b90890062a741"
+        }
+      }
+    },
+    "487b15d7-f1aa-43f2-a684-2c1e73b7f372": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797330931538,
+      "endedAt": 1797330933550,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\2d\\2d8e03372306fc2a8b643da5d52deb6f718e763638cf94743b8b90890062a741",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\60\\601a19f3cdd26ef9f80c42e4f50aabf891c588ca0ddbfbe1d546b7f6c89e00e1"
+        }
+      }
+    },
+    "fe719411-59e6-4efb-9f04-3f4a4f4be5dc": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797331059685,
+      "endedAt": 1797331061687,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\60\\601a19f3cdd26ef9f80c42e4f50aabf891c588ca0ddbfbe1d546b7f6c89e00e1",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\b7\\b7c2dabf663a8aef9abf05904e3f341fb3ad35de71422bcb9d626f1a04f512a6"
+        }
+      }
+    },
+    "6d1bc8f5-ab96-4f8c-acb2-50e2fcc096b5": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797331880470,
+      "endedAt": 1797331882481,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\b7\\b7c2dabf663a8aef9abf05904e3f341fb3ad35de71422bcb9d626f1a04f512a6",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\0e\\0ea00ad74e779751cd446b5bb702d660ae295c4501b1795646be3d91fb8e482d"
+        }
+      }
+    },
+    "10f059a7-bc64-44bf-b663-a082e3116a2b": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797331898954,
+      "endedAt": 1797331900956,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\0e\\0ea00ad74e779751cd446b5bb702d660ae295c4501b1795646be3d91fb8e482d",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\08\\0864296051417209e5a4365195472add2af27705ff1fedb4107cea895970f33f"
+        }
+      }
+    },
+    "fcbca76a-325a-40da-9553-8b85e771c5ec": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797332542772,
+      "endedAt": 1797332544787,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\08\\0864296051417209e5a4365195472add2af27705ff1fedb4107cea895970f33f",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\0b\\0b3d9744e58a690cb3d07ea6b8f1bbc5e26754798a162d3bd31aff128f15d6f0"
+        }
+      }
+    },
+    "15c951c8-d8e5-47b2-8755-a8be51b52a90": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797332568538,
+      "endedAt": 1797332570543,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\0b\\0b3d9744e58a690cb3d07ea6b8f1bbc5e26754798a162d3bd31aff128f15d6f0",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\37\\371c40af790311a47caa864ab105da7a5850ae17b583b03a10e9b8c6dc8e23ca"
+        }
+      }
+    },
+    "2ed230d9-74e0-4bd8-b273-020c75049b98": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797332582758,
+      "endedAt": 1797332584766,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\37\\371c40af790311a47caa864ab105da7a5850ae17b583b03a10e9b8c6dc8e23ca",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\6a\\6a236c8424549bf577f767eb38883d767ed362d442f32d81536b7388920d8e43"
+        }
+      }
+    },
+    "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797332602928,
+      "endedAt": 1797332604934,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\6a\\6a236c8424549bf577f767eb38883d767ed362d442f32d81536b7388920d8e43",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\ee\\ee01f95f0f2ed2ae1d33d0a2b2f537a42f8be304d80e537dc4338c49cf327ce6"
+        }
+      }
+    },
+    "faed1abd-8e31-4b1f-9b73-c3e0207a9280": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341849121,
+      "endedAt": 1797341851130,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\ee\\ee01f95f0f2ed2ae1d33d0a2b2f537a42f8be304d80e537dc4338c49cf327ce6",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\b4\\b4c6e9ddb3e07b88509f876f800b6fbb44dcc9738abda008dd4f5d821e80e2a6"
+        }
+      }
+    },
+    "49816548-e9dc-443b-a1cd-3b55fc727d80": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341853625,
+      "endedAt": 1797341855632,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\b4\\b4c6e9ddb3e07b88509f876f800b6fbb44dcc9738abda008dd4f5d821e80e2a6",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\4e\\4e53eebc0a5a1101c44b2d2afa81019fc52e8d2a18df2a3330b4f0fe139b67a1"
+        }
+      }
+    },
+    "c2b6e740-0a9c-46af-ab78-28eb7140a85d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341857081,
+      "endedAt": 1797341859089,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\4e\\4e53eebc0a5a1101c44b2d2afa81019fc52e8d2a18df2a3330b4f0fe139b67a1",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\84\\8461764d1af58bdc62648ec1e337e458030808a8dc823bd758772a4a21dbbb74"
+        }
+      }
+    },
+    "8678ab0f-3104-4bdb-81a9-7ce6fe80a164": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341860265,
+      "endedAt": 1797341862270,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\84\\8461764d1af58bdc62648ec1e337e458030808a8dc823bd758772a4a21dbbb74",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\f2\\f28023be7e756a4901e04dec53401d3f84eae15b112f01d6835793a44abb1b50"
+        }
+      }
+    },
+    "f388ed14-a656-4fb3-98c0-cf54238edeb2": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341876981,
+      "endedAt": 1797341878997,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\f2\\f28023be7e756a4901e04dec53401d3f84eae15b112f01d6835793a44abb1b50",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\a0\\a01246c35f40cbc46e6e0d7696a217734b5fd43b49f9fd3dd49b8fc97bec0646"
+        }
+      }
+    },
+    "3570c93a-57a8-4b43-a017-37be9ce60337": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341881763,
+      "endedAt": 1797341883770,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\a0\\a01246c35f40cbc46e6e0d7696a217734b5fd43b49f9fd3dd49b8fc97bec0646",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\54\\545a2ab7b5926072081f8ff4fbbf982f78e77a46fded67592059c98600a9800b"
+        }
+      }
+    },
+    "a3358af7-cda1-47e7-a08e-a21206c07dd9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341888867,
+      "endedAt": 1797341890877,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\54\\545a2ab7b5926072081f8ff4fbbf982f78e77a46fded67592059c98600a9800b",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\58\\585c93e773b8c6f01571af3fed36d993b990b5fc567d382fec1c8395236fa21c"
+        }
+      }
+    },
+    "01b9b31c-ca67-4c0a-b80a-ced5ff297c33": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341891551,
+      "endedAt": 1797341893563,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\58\\585c93e773b8c6f01571af3fed36d993b990b5fc567d382fec1c8395236fa21c",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\dd\\dd17efdc4ebc017db536200c16967902e22dd828ba838b648726bb60710af089"
+        }
+      }
+    },
+    "4f74b8a2-811b-4f7e-aff4-e083c22a4804": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797341895641,
+      "endedAt": 1797341897646,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\dd\\dd17efdc4ebc017db536200c16967902e22dd828ba838b648726bb60710af089",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\55\\5550cfcc50fd61f46b7c0dab47c103d27aeee8fff8893213e6514c2ca9a1e35b"
+        }
+      }
+    },
+    "7f153c12-d268-4532-8c0c-c96b4b5b817e": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797347010941,
+      "endedAt": 1797347013277,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\55\\5550cfcc50fd61f46b7c0dab47c103d27aeee8fff8893213e6514c2ca9a1e35b",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\79\\79a6ab80d333081997226c0356dce45ba3a2411b704637e9ffb18e7402bfc8a9"
+        }
+      }
+    },
+    "7735d097-6733-405b-85d6-c3f33c67dbc9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797347015606,
+      "endedAt": 1797347017609,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\79\\79a6ab80d333081997226c0356dce45ba3a2411b704637e9ffb18e7402bfc8a9",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\d4\\d481feaf445a674fb49cb7ab239aa0467192625e0dbfb2e1f0b8e1b47e993db6"
+        }
+      }
+    },
+    "0544e34f-4794-42ce-bc66-699c71877f59": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797347019422,
+      "endedAt": 1797347021438,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\d4\\d481feaf445a674fb49cb7ab239aa0467192625e0dbfb2e1f0b8e1b47e993db6",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\52\\52f92511658709aec302cae7e743a594f4d6523b6d59891fbc95c0a53f8e668a"
+        }
+      }
+    },
+    "43b47923-792a-460b-ba6b-9a42c2711d98": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797347025725,
+      "endedAt": 1797347027735,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\52\\52f92511658709aec302cae7e743a594f4d6523b6d59891fbc95c0a53f8e668a",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\0e\\0ebfc756df1c988835e795684a8a29b3f58a1b8be59df6d92f500ded9ec2f139"
+        }
+      }
+    },
+    "a86b0227-7f4e-4c50-bdf4-6fd9d2dc4628": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797347034367,
+      "endedAt": 1797347036382,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\0e\\0ebfc756df1c988835e795684a8a29b3f58a1b8be59df6d92f500ded9ec2f139",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\64\\6459d3c892ffd94ddd7022761a6e1c3334c5f71c6c76dc41241ed69ed357c573"
+        }
+      }
+    },
+    "88951ed2-40ab-4390-84aa-ae45bf6295b8": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797347039472,
+      "endedAt": 1797347041479,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\64\\6459d3c892ffd94ddd7022761a6e1c3334c5f71c6c76dc41241ed69ed357c573",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\d8\\d8b57f80b770654076b113b1cff747036a34de6e665149d4d4c7da256fe3d964"
+        }
+      }
+    },
+    "db9dd509-4772-4b1e-8ba2-285200eb1418": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797416172735,
+      "endedAt": 1797416172737,
+      "files": {
+        "index.html": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\d8\\d8b57f80b770654076b113b1cff747036a34de6e665149d4d4c7da256fe3d964",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\61\\61d2db2420c97efd4a423b6e4ca878d96196101bb7ff69b596bf39bdd4d0f586"
+        }
+      }
+    },
+    "16c04e7d-235c-4766-b306-56b012bf5696": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797416920136,
+      "endedAt": 1797416920138,
+      "files": {
+        "NOTES.md": {
+          "before": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\b8\\b820bf121d8a50a39ef1f95906caa3ebbc1f121f3f08a29e3be18610dd6d20f2",
+          "after": "C:\\Users\\poopd\\.cache\\hyperframes\\history\\e146367c-eb62-4606-9dc8-b6ae70accec4\\blobs\\58\\58918f3a8b50c0201026b9488d5c5b8ecf49520a5f168f628ac21887fdeae556"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+      "id": "c71f3746-4e80-4cbe-9bc7-4744c1771c5f"
+    },
+    "revisions": {
+      "593dd63f-773d-435a-84db-cb40d7b9d537": [
+        {
+          "id": "d308b198-8baa-4c44-b0d2-ccdd32e0b888",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\d308b198-8baa-4c44-b0d2-ccdd32e0b888.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797326890842,
+          "contentHash": "9e3a3bebfaf672ea01fafc4318d8d27e7ebfcf1f165e1a8d71cbe63b6b76f2e3",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "8276128c-e20c-4045-9b0f-a9c44e8dcf76": [
+        {
+          "id": "763dd2ea-3c73-48e0-9df9-8dd44bb1af34",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\763dd2ea-3c73-48e0-9df9-8dd44bb1af34.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797327260121,
+          "contentHash": "0b2667404fbd128a400db0636a974b797a8f6cd87ff877e7b8517def8302e8e9",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "bbbec4e2-f683-45eb-9f21-8bd8562e03b4": [
+        {
+          "id": "a6b27c47-9f42-448c-bef4-9b97ab639c12",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\a6b27c47-9f42-448c-bef4-9b97ab639c12.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797327533505,
+          "contentHash": "06558b5aca0123a3d36bf89ef6959bf7d7f8edd115fa066e28ca18fdf5e70c5c",
+          "revision": "bbbec4e2-f683-45eb-9f21-8bd8562e03b4",
+          "inputFingerprint": "be414c0de5bca2653c0f230a72ed2d1711879ae81674f33220c3ca472796fed1",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "id": "51c7bc71-7f08-49ee-8753-6f8e8e386906",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\51c7bc71-7f08-49ee-8753-6f8e8e386906.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797327544412,
+          "contentHash": "06558b5aca0123a3d36bf89ef6959bf7d7f8edd115fa066e28ca18fdf5e70c5c",
+          "revision": "bbbec4e2-f683-45eb-9f21-8bd8562e03b4",
+          "inputFingerprint": "f5db0ba03e41f74103d91ef422c32fc81f5f0fae5a944d2217ceb5e3cbb36096",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "320ec2c7-b1a2-450a-a710-19aa7cbc6e88": [
+        {
+          "id": "469b4a94-fd33-4f63-bfa1-37ec7f917d89",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\469b4a94-fd33-4f63-bfa1-37ec7f917d89.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797330104902,
+          "contentHash": "7286c84637b2fdd81e1d2bc5563b29afe8cc7e53b6f558d4912e5e1b342fc127",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "487b15d7-f1aa-43f2-a684-2c1e73b7f372": [
+        {
+          "id": "4e856983-1987-4633-a580-703046ab44b6",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\4e856983-1987-4633-a580-703046ab44b6.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797330941733,
+          "contentHash": "e047938faa2134926e6584793b46dc5482e0b30065bc840ebffda0fe993f8ac2",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "fe719411-59e6-4efb-9f04-3f4a4f4be5dc": [
+        {
+          "id": "77c6e229-3201-4341-9563-ad9bcf846538",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\77c6e229-3201-4341-9563-ad9bcf846538.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797331068332,
+          "contentHash": "9a70bf04fa5ac6543a9ea5b201662b244e6e1814072026cd47ca5d9b30357531",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "10f059a7-bc64-44bf-b663-a082e3116a2b": [
+        {
+          "id": "f5f2b0e2-1248-4d65-ba20-4d176ac4844b",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\f5f2b0e2-1248-4d65-ba20-4d176ac4844b.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797331909148,
+          "contentHash": "d4d3e0e20cd25726c967f0134b84a981ffaff72e37a8744410922ee667d32c49",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec": [
+        {
+          "id": "2d5fa1b9-53ab-4e9a-9e7f-b4f54775dcae",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\2d5fa1b9-53ab-4e9a-9e7f-b4f54775dcae.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797332612876,
+          "contentHash": "413ddbfe07f9f362f894fb76b95163bc2c90d9fc97f185f0a7170a1e574df594",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "4f74b8a2-811b-4f7e-aff4-e083c22a4804": [
+        {
+          "id": "d9e547d2-b0d0-46b0-97d7-73d65fac39a2",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\d9e547d2-b0d0-46b0-97d7-73d65fac39a2.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797341904972,
+          "contentHash": "a81f2c71e0d2913e7009c6282c030366ed759e7fbc2c7a11f96b428731a404ea",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "88951ed2-40ab-4390-84aa-ae45bf6295b8": [
+        {
+          "id": "3fea371f-64b5-4784-bf59-3e72f87d2ac5",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\3fea371f-64b5-4784-bf59-3e72f87d2ac5.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797347048430,
+          "contentHash": "bd8bd1e0be5401401b0461f79a3f6f29ea934644663192b3381166f3887fc2e9",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "db9dd509-4772-4b1e-8ba2-285200eb1418": [
+        {
+          "id": "c71f3746-4e80-4cbe-9bc7-4744c1771c5f",
+          "scope": "project",
+          "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\c71f3746-4e80-4cbe-9bc7-4744c1771c5f.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 45000,
+              "cache": true,
+              "contrast": true,
+              "craft": true,
+              "strict": false,
+              "snapshots": false,
+              "safeZones": [
+                "tiktok",
+                "reels",
+                "shorts"
+              ],
+              "browserGpuMode": "auto",
+              "includeUnmounted": false
+            }
+          },
+          "createdAt": 1797416180327,
+          "contentHash": "efc91937701c6a28a8a4c3ef5509713eb0549ff1f4f8c49865496309a86e8f7a",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "dd6a51db-a28e-4bb9-bd13-f6d33b819131",
+        "scope": "project",
+        "report": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\checks\\dd6a51db-a28e-4bb9-bd13-f6d33b819131.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 45000,
+            "cache": true,
+            "contrast": true,
+            "craft": true,
+            "strict": false,
+            "snapshots": false,
+            "safeZones": [
+              "tiktok",
+              "reels",
+              "shorts"
+            ],
+            "browserGpuMode": "auto",
+            "includeUnmounted": false
+          }
+        },
+        "createdAt": 1797326857804,
+        "contentHash": "68380e04987b6e800237314c2f5c1e3391daf44db9728e3234228027e656f7ba",
+        "revision": null,
+        "inputFingerprint": "018a32c637e725ed2bef6de8d30887f7cd18e2e92f796cd60b6310edb3b0ebf9",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+      "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-10"
+    },
+    "revisions": {
+      "593dd63f-773d-435a-84db-cb40d7b9d537": [
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-0",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909676,
+          "contentHash": "e804f1c6a9839dc49231d63d16619509e0fbba8e13a20c71deebab7d6cb7e3fb",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-1",
+          "time": 3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909676,
+          "contentHash": "894e6ad99acd2c941ac836afb270d350db1b18d6953272d401b3fd83891c5642",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-2",
+          "time": 6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909676,
+          "contentHash": "b9c08b9b145abf6701d51a6146f075179f01f7d67ab1c356e1aed8a43daa3d74",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-3",
+          "time": 9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909676,
+          "contentHash": "3b01d1ca85c3bc5e6b653be1063587fba22e3e0d1e942786b1f1877420cd3e0f",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-4",
+          "time": 13,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909676,
+          "contentHash": "37036d0ae7a3a75a857cb2b356c60f508392d94d0e3d1e2f8a575252862be369",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-5",
+          "time": 17,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909676,
+          "contentHash": "3e850051a15da351c93aa6ecfd1bdae198831de6866049430a1a5897db9e8cb2",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-6",
+          "time": 20,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909677,
+          "contentHash": "a7b3d65aa03e59a196d9afdcebc9dd7b6394f5fd849436c2a9373b22c2289730",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-7",
+          "time": 25,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909677,
+          "contentHash": "7cb5d6b8424f2a47ea897571dca787103cc8d11500e564908b69ee903c704908",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-8",
+          "time": 29,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909677,
+          "contentHash": "e9ae7d1cc7553b0637f9987de5a42468240b8789abc70a16b7b09cd4b5379173",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "9ef8434a-2bd2-4398-a501-6a4cd1e08160-9",
+          "time": 29.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797326909677,
+          "contentHash": "d56e62c7f8dbb91113148177219c2a67e985b24d1e8e7a42344fb645390c7991",
+          "revision": "593dd63f-773d-435a-84db-cb40d7b9d537",
+          "inputFingerprint": "83983fef1a922fbf7df8edbf8a505dfc8332a35f3d2bc8747e3bd20087fa71bd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        }
+      ],
+      "8276128c-e20c-4045-9b0f-a9c44e8dcf76": [
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-0",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269969,
+          "contentHash": "e804f1c6a9839dc49231d63d16619509e0fbba8e13a20c71deebab7d6cb7e3fb",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-1",
+          "time": 3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269970,
+          "contentHash": "894e6ad99acd2c941ac836afb270d350db1b18d6953272d401b3fd83891c5642",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-2",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269971,
+          "contentHash": "fa3a8f2a39f80167c4fc8a37a2a6fb29819ec3f0821fe14061fd5093d0090222",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-3",
+          "time": 9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269971,
+          "contentHash": "3abe77cf81c79da5c55fde80f73823eac8d060ac816a1fdf329bfc4f4fdea856",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-4",
+          "time": 13,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269972,
+          "contentHash": "355524679a7908aa31deeb39f29a843c29f6bd51882f4e756a93d87056ca8c7e",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-5",
+          "time": 17,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269972,
+          "contentHash": "e510cf166c5762dfeaa8a7dccc00c53302f65fed2f97e073d08e3a033e06928b",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-6",
+          "time": 21,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269973,
+          "contentHash": "5cc0c0399f4805244f74b17fb098d391ac3b717aebad124154d8f3df2b4acfcf",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-7",
+          "time": 26,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269973,
+          "contentHash": "283e0bf50107a6ca2f6c88447e13f7a9ee8f3304697ceea3a1c7bbc620cc4061",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-8",
+          "time": 29,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269974,
+          "contentHash": "e9ae7d1cc7553b0637f9987de5a42468240b8789abc70a16b7b09cd4b5379173",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        },
+        {
+          "scope": "full",
+          "id": "c4e76f9b-40d3-4ae9-89d7-ac27e953f3ef-9",
+          "time": 29.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327269975,
+          "contentHash": "d56e62c7f8dbb91113148177219c2a67e985b24d1e8e7a42344fb645390c7991",
+          "revision": "8276128c-e20c-4045-9b0f-a9c44e8dcf76",
+          "inputFingerprint": "52f58215a909c513a84e1dc115bcbedea4098debb2322d0446fc38240eef31fb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision",
+          "status": "cleaned"
+        }
+      ],
+      "449f430c-ced2-4a38-b2e3-e7023c106774": [
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358000,
+          "contentHash": "e804f1c6a9839dc49231d63d16619509e0fbba8e13a20c71deebab7d6cb7e3fb",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-01-at-3s.png",
+          "time": 3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358001,
+          "contentHash": "ac40dabf5b807b2796a4aca77dc1749f0d30f0ee68c1a676a3a7a2c705373f9f",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-02-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358002,
+          "contentHash": "1bafc70e8a121e250d2564089938822367f0aba8be706afb2bd45ed7a7840bcd",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-03-at-9s.png",
+          "time": 9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358003,
+          "contentHash": "1f21e4de4a8a841b6983f4d56447e8a7b85964d5328149398a35ac6f5b04c768",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-04-at-13s.png",
+          "time": 13,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358004,
+          "contentHash": "355524679a7908aa31deeb39f29a843c29f6bd51882f4e756a93d87056ca8c7e",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-05-at-17s.png",
+          "time": 17,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358005,
+          "contentHash": "e510cf166c5762dfeaa8a7dccc00c53302f65fed2f97e073d08e3a033e06928b",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-06-at-21s.png",
+          "time": 21,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358006,
+          "contentHash": "da87b8201281e3e3ba9d00ce6cad2cbdddf93ed1e78b5677ba841069312149c9",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-07-at-26s.png",
+          "time": 26,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358007,
+          "contentHash": "c07518630df5e8d06a51029d32b0665b0e32c099f9fbc4deb9a38ed2dc8df0ca",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-08-at-29s.png",
+          "time": 29,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358008,
+          "contentHash": "28895114d6322194b141039d65981e06dbd05d76cba78b527e39b8940b632298",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "6036d4a0-1424-4191-be2f-609b2eb6e4c6-9",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\45acceb2-cc8a-4a8c-a282-e4e0b8b2f814\\frame-09-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327358009,
+          "contentHash": "fd748d5deedcf4b3e1d479a6e82abb9c9b1b45e0b7fd968d038bbbd057e3efe6",
+          "revision": "449f430c-ced2-4a38-b2e3-e7023c106774",
+          "inputFingerprint": "bd7f3abb2156761a283b4fc677d86330f472b79c7c78067dc99d0d019b73cbdb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "222d716c-3c1a-47a1-a751-0be3187216b4": [
+        {
+          "scope": "full",
+          "id": "c56a37e9-cc85-4ac4-b124-b6e3cb9be4f2-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7ad916ab-3488-4977-8d8a-b0c147a610da\\frame-00-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327475355,
+          "contentHash": "c0dc14611ad75c84ae004e1dc999fafd739f0b5138e8ac354e49c3117e49126c",
+          "revision": "222d716c-3c1a-47a1-a751-0be3187216b4",
+          "inputFingerprint": "c8ffa803fff62e8bd78d47dccbca332254d08e2c15297b384904951cc9260c42",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c56a37e9-cc85-4ac4-b124-b6e3cb9be4f2-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7ad916ab-3488-4977-8d8a-b0c147a610da\\frame-01-at-9s.png",
+          "time": 9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327475356,
+          "contentHash": "e8cb88449a96821a8ba00743f06e0df45a2ab32f98e20bce026ee1305567edb2",
+          "revision": "222d716c-3c1a-47a1-a751-0be3187216b4",
+          "inputFingerprint": "c8ffa803fff62e8bd78d47dccbca332254d08e2c15297b384904951cc9260c42",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c56a37e9-cc85-4ac4-b124-b6e3cb9be4f2-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7ad916ab-3488-4977-8d8a-b0c147a610da\\frame-02-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797327475357,
+          "contentHash": "fd748d5deedcf4b3e1d479a6e82abb9c9b1b45e0b7fd968d038bbbd057e3efe6",
+          "revision": "222d716c-3c1a-47a1-a751-0be3187216b4",
+          "inputFingerprint": "c8ffa803fff62e8bd78d47dccbca332254d08e2c15297b384904951cc9260c42",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "320ec2c7-b1a2-450a-a710-19aa7cbc6e88": [
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113346,
+          "contentHash": "25254f1a3f58b3db2048d581422465890faaf58ec81d6a2ce650519ceee3cf10",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-01-at-1.5s.png",
+          "time": 1.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113347,
+          "contentHash": "3d8601d041c7bf4c4f190857b00e9866e987eb7aa8306ede4c898e90892e4ba5",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-02-at-3s.png",
+          "time": 3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113348,
+          "contentHash": "0c6d9dea98823be4cc3122b66ff40bd9450664eee12a3585e689b01fe6451e4d",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-03-at-4.5s.png",
+          "time": 4.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113349,
+          "contentHash": "26871ba6ee2810b84d7cd220e32da9d70410755116b2ee3cd1726b079b211475",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-04-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113351,
+          "contentHash": "afed1ab46f5395bef29e9fefe95478f88815dfa6f33c6606b32b5d7cd9853844",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-05-at-10s.png",
+          "time": 10,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113352,
+          "contentHash": "0cc6fc4ef6d58c8d56b25f3ba1ffce47376bd71587aa74dceeff285efbb07ce3",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-06-at-12s.png",
+          "time": 12,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113353,
+          "contentHash": "ae4735883979e380efa2e6ae4636d05fcd9bf8c25737bcfd04f9ae262fdeb2c6",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-07-at-20s.png",
+          "time": 20,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113354,
+          "contentHash": "517d90864c5c54823a6e00fdf452722194e3a10ffeca865c958f13ec75ed1931",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-08-at-29s.png",
+          "time": 29,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113355,
+          "contentHash": "f93769801a050e584e8b1b89c354cbc0e27cf098f68668597259288554a04cc6",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "c980b82b-8450-459c-a4ec-8c601fabf5bd-9",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\ae1f59fc-5ed1-4503-8930-f5474b1f64a0\\frame-09-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330113357,
+          "contentHash": "3f57bbc3ec46dbb6f626c7f1f304030087c1856537ec6c74f1ea6841a95668f5",
+          "revision": "320ec2c7-b1a2-450a-a710-19aa7cbc6e88",
+          "inputFingerprint": "0a7ca1e63de7d37306fb482aa1f9cd8bf8be462af73ab759c94011db2a949435",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "487b15d7-f1aa-43f2-a684-2c1e73b7f372": [
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950003,
+          "contentHash": "7ac32c25c1814ac977e1fb67f3444bf6d769dc1b2e4bd070da7d7d111492b8fc",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-01-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950005,
+          "contentHash": "3539425e181e2b68655d25213595b1c41f837288dc61193bbd36b5c0703dfaa4",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-02-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950007,
+          "contentHash": "3539425e181e2b68655d25213595b1c41f837288dc61193bbd36b5c0703dfaa4",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-03-at-4s.png",
+          "time": 4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950009,
+          "contentHash": "73f1492b4a0a9b3af91c2e745a0cbf35fb8c32e4c39950c60c4ab842ead7522c",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-04-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950011,
+          "contentHash": "32d9543c256827c113de4607f846cb9c42b9beb4ecc1f807bbc04a7944e7c7b3",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-05-at-10s.png",
+          "time": 10,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950013,
+          "contentHash": "ed3228b8268117a08622ac4434588dbbe7b61032a942cd35f82078e2b9f78730",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-06-at-12s.png",
+          "time": 12,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950015,
+          "contentHash": "ac25a1c10472c9f8fd1953e88b0d35c41078d7f4a90bcaebb7830d89150c7308",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-07-at-13.5s.png",
+          "time": 13.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950017,
+          "contentHash": "5b4c3c214af3dd96a29798ab5307f08d588a832da8c4f3c9d0d4f53465b88f06",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-08-at-14.9s.png",
+          "time": 14.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950019,
+          "contentHash": "28c8e99088aac08425ca5ea53afcdce013ceb352349f9b60ed6e651a43ad2bf9",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0bb86930-4c8f-457f-b54c-96a1a6655383-9",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\40525acf-0876-4c98-b255-1e9e850c7bf1\\frame-09-at-14.75s.png",
+          "time": 14.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797330950021,
+          "contentHash": "5f695dd4b091839b12cef2c8053d75309b2ea6561fe8a01fc220650bb1b05b89",
+          "revision": "487b15d7-f1aa-43f2-a684-2c1e73b7f372",
+          "inputFingerprint": "204cc575e7a941b71996e7f5cf7354fa6388ab4d2d7130737f6ae8afc6a8a3cd",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "fe719411-59e6-4efb-9f04-3f4a4f4be5dc": [
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076319,
+          "contentHash": "7ac32c25c1814ac977e1fb67f3444bf6d769dc1b2e4bd070da7d7d111492b8fc",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-01-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076321,
+          "contentHash": "3539425e181e2b68655d25213595b1c41f837288dc61193bbd36b5c0703dfaa4",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-02-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076323,
+          "contentHash": "3539425e181e2b68655d25213595b1c41f837288dc61193bbd36b5c0703dfaa4",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-03-at-4s.png",
+          "time": 4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076325,
+          "contentHash": "73f1492b4a0a9b3af91c2e745a0cbf35fb8c32e4c39950c60c4ab842ead7522c",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-04-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076327,
+          "contentHash": "32d9543c256827c113de4607f846cb9c42b9beb4ecc1f807bbc04a7944e7c7b3",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-05-at-10s.png",
+          "time": 10,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076328,
+          "contentHash": "ed3228b8268117a08622ac4434588dbbe7b61032a942cd35f82078e2b9f78730",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-06-at-12s.png",
+          "time": 12,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076330,
+          "contentHash": "3df8c491da7099985296246fe0f7ee4361d17deef64d7d49c7f01467a5538ea2",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-07-at-13.5s.png",
+          "time": 13.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076332,
+          "contentHash": "9148e649a9b4793d25b0b90a984053d38d7d0b7c104611131d4d003e2c6e0050",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-08-at-14.9s.png",
+          "time": 14.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076334,
+          "contentHash": "0064c8b71b134a72954c2b863276accd4481d128647773e04231ec6f820a43ad",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "d3dea14a-8444-4542-9b92-f9edb6f6a90d-9",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\7a5c2922-4b10-40db-9d9b-c005782d6531\\frame-09-at-14.75s.png",
+          "time": 14.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331076336,
+          "contentHash": "5361a9e8e312f34bfd5f857672daeca38456c9adb019238d00db027a878f5db2",
+          "revision": "fe719411-59e6-4efb-9f04-3f4a4f4be5dc",
+          "inputFingerprint": "6c858a54a139d9f42b97b6752a17a764722acf79791f66d8c8bb94e4ac6c9dc0",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "10f059a7-bc64-44bf-b663-a082e3116a2b": [
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917595,
+          "contentHash": "18db26ed2f0b341924215988c69d95af95c41cc519750788e9f9e84414e16e52",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-01-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917598,
+          "contentHash": "9aa68e4db59947cc4d8b3b8a0a3baba884dcfab826e88ca42dbe04b054d47684",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-02-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917601,
+          "contentHash": "9aa68e4db59947cc4d8b3b8a0a3baba884dcfab826e88ca42dbe04b054d47684",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-03-at-3.5s.png",
+          "time": 3.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917603,
+          "contentHash": "47ebc6fe727283f458c8bfc5a5e90d278dbeccd44ddabd07f0c486a18e8ede8b",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-04-at-4.5s.png",
+          "time": 4.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917606,
+          "contentHash": "d23deb419fa015303d419d026766162495dd1358bf0ec001bbbbddb3b0d48a75",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-05-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917608,
+          "contentHash": "0f832eeffd4983104c6b3180665612f9fa2a973ff19ddc236e7436d2b2e39eba",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-06-at-10s.png",
+          "time": 10,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917611,
+          "contentHash": "ed3228b8268117a08622ac4434588dbbe7b61032a942cd35f82078e2b9f78730",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-07-at-12s.png",
+          "time": 12,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917614,
+          "contentHash": "ae404e5dc5cdbaaf862e665171390218576c37713e4cbe71c5afaabe8a18853b",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-08-at-13.5s.png",
+          "time": 13.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917616,
+          "contentHash": "8670bf907285485bb895011bf7c15366b9b4a08d55728037b73dfe1cd96a5e6c",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-9",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-09-at-14.9s.png",
+          "time": 14.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917619,
+          "contentHash": "5ca48b809f9b959bc02f029b11a2fef3b51dcbda01c87b4562b76e11749255aa",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "a38f05db-0e4e-497c-9cca-00724fcb940f-10",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8c5efb05-5b08-4ea3-a8a7-03725a31b5fb\\frame-10-at-14.75s.png",
+          "time": 14.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797331917622,
+          "contentHash": "6b9eb1840dbe42617381a87641dce7783470ce662a292e8852bcd4cff9dd5a47",
+          "revision": "10f059a7-bc64-44bf-b663-a082e3116a2b",
+          "inputFingerprint": "6e5d2d4b27392a71006f0f1c3a074fb82c250bf65f26f64e3989ece37569a59c",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec": [
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621786,
+          "contentHash": "2f1bbf592121697f8e4f79328b2355c3dcc50e7dad8b685f1264058d73e32e2e",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-01-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621789,
+          "contentHash": "56d15297c85c3004b20cbb5af409fb0a724bbcee25afff03e02812d0ae147b1d",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-02-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621792,
+          "contentHash": "56d15297c85c3004b20cbb5af409fb0a724bbcee25afff03e02812d0ae147b1d",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-03-at-3.5s.png",
+          "time": 3.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621795,
+          "contentHash": "ad7251d9ca355e11d38bac31d3d41f146f1713411041b6e47cd64e1053c869cd",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-04-at-4.5s.png",
+          "time": 4.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621798,
+          "contentHash": "d23deb419fa015303d419d026766162495dd1358bf0ec001bbbbddb3b0d48a75",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-05-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621801,
+          "contentHash": "be21e4ebc9db977f50ecfa3ccae25d8ff6e9333a10c49febc95c255b3c13fa8d",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-06-at-10s.png",
+          "time": 10,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621804,
+          "contentHash": "26b26ef7fbdc36b186b3aff0818431007f96582f7ded5fb8fd9aea7c7541844b",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-07-at-12s.png",
+          "time": 12,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621807,
+          "contentHash": "fc0cf41512797f5e6911ce01b218a92f5166b1c36237bbc4e54a5cae742711be",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-08-at-13.5s.png",
+          "time": 13.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621811,
+          "contentHash": "59e5cdcbdda3be198b6e6831a6dc175bfdd7714a2d4e53b9db0d8c964249b641",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-9",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-09-at-14.9s.png",
+          "time": 14.9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621814,
+          "contentHash": "3fe20f4c0bd9f4d748aed2d70c6f5e3724546f97415741e709848af99dfde4f0",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "184d7d6c-f1f5-47d7-b0a0-733807c0558c-10",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\017c8bc3-551b-433e-93d8-1c38f2a8ea4f\\frame-10-at-14.75s.png",
+          "time": 14.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797332621817,
+          "contentHash": "36fdfbe82bab416bbddf8c48066791d7826d512c1ea0b660af176a1f8c75c881",
+          "revision": "e1a94ff5-4d08-4a9f-bbd1-8280a7302bec",
+          "inputFingerprint": "b8d6d0db2e8db4f5f0f73822c012bad1efa4026441ed0d09b786577d5635cffb",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "4f74b8a2-811b-4f7e-aff4-e083c22a4804": [
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913321,
+          "contentHash": "2961e99d1259c1c20a68f65e0627d33f98262bf22dfc4e28ac9825f748b3b4ae",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-01-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913325,
+          "contentHash": "6ec53e68a046da5429c1553ac25531ae47a817ee2cddfe9561225683f8f7d63b",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-02-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913329,
+          "contentHash": "6ec53e68a046da5429c1553ac25531ae47a817ee2cddfe9561225683f8f7d63b",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-03-at-4s.png",
+          "time": 4,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913332,
+          "contentHash": "01c52305b6b28644ca72b08043f4f8d0cd7334248126db70323e354e7d086b2f",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-04-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913335,
+          "contentHash": "32b7f01ac18140aba1d0a146158ad29a9772b2bd4139b968fcee47e503abe9b4",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-05-at-9.5s.png",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913339,
+          "contentHash": "c7ba108ed728d108bdd2b4c3be5bfa60b1b4f4cb87a98da094ddd646b5bdab3b",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-06-at-10.5s.png",
+          "time": 10.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913342,
+          "contentHash": "c3fa318e1c5de925feca35b64215d17432fafbcc4245e6af3d7d0fe6d24525fb",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-07-at-12s.png",
+          "time": 12,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913345,
+          "contentHash": "0f80cefb132301368b5f6477acec64d322a3acc74ffe440f0c5b0c093c5fd16a",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-08-at-13.5s.png",
+          "time": 13.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913349,
+          "contentHash": "cacc75132d404e0ebea0cc7306bd22810127a5571821007a4de4fd13324096cf",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-9",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-09-at-14.5s.png",
+          "time": 14.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913352,
+          "contentHash": "a6c2bc7e4fd7b5966f171dad3da5b3fe512953491c301cb80b6050e10957d198",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "146ee21d-e6fc-485c-b7cf-37ec47620420-10",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\bcb434c6-912a-4ffd-8217-fb9d3a8a0816\\frame-10-at-14.75s.png",
+          "time": 14.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797341913356,
+          "contentHash": "a723cc231dd80c1f985568c5cd27a66675f2753b85a42cb21771ef2d6bff87e6",
+          "revision": "4f74b8a2-811b-4f7e-aff4-e083c22a4804",
+          "inputFingerprint": "d9f41df2a0ccf6cdb910e0a6cf0fdd5b298f001aed5fc14a3d67a8474725838b",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "88951ed2-40ab-4390-84aa-ae45bf6295b8": [
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056274,
+          "contentHash": "2961e99d1259c1c20a68f65e0627d33f98262bf22dfc4e28ac9825f748b3b4ae",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-01-at-1s.png",
+          "time": 1,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056278,
+          "contentHash": "c3641e5769551e7be3f52ec154c8d8003172248055987e84f51f9c2ffd7b0c41",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-02-at-2s.png",
+          "time": 2,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056282,
+          "contentHash": "c3641e5769551e7be3f52ec154c8d8003172248055987e84f51f9c2ffd7b0c41",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-03-at-7s.png",
+          "time": 7,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056285,
+          "contentHash": "08d16346f82444f7fe64bbed1ea039e3133e298eb50f1cd19cb7fa3c1cdb55e2",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-04-at-9.5s.png",
+          "time": 9.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056288,
+          "contentHash": "9cfbf39d97a79bd9f9d678ac746467bd9588bd770eb4a6ad9282ed3c5df8dcc4",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-05-at-10.5s.png",
+          "time": 10.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056291,
+          "contentHash": "db7e09f041e257d0017ced2f5d9b48dcba0c597a6f9fa892fa4473c6d4bc47ee",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-06-at-13.5s.png",
+          "time": 13.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056294,
+          "contentHash": "5e74bb4b60a0c71ffa3ac60f5bfe56cbd1e9a9e7323007bd1e2178a647a9f1b6",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-07-at-14.5s.png",
+          "time": 14.5,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056297,
+          "contentHash": "5c352aa2b01b3e4923ef384ea481ffbbc0ad937a8c2c708e1cee84df247e0274",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "0066070c-47b5-462e-ad4c-0e05861e4d1d-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\8236e431-df0d-4dbc-ba3f-4dcb00687978\\frame-08-at-14.75s.png",
+          "time": 14.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797347056300,
+          "contentHash": "91d6ebea061d77cf8b5942b82cf4520b1f3b30f447cc3431432ff1fddcc727cc",
+          "revision": "88951ed2-40ab-4390-84aa-ae45bf6295b8",
+          "inputFingerprint": "984d012fe863c4cf4947d2d1c08448d0b689646c5aff33522526d5279f1d0e1a",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ],
+      "db9dd509-4772-4b1e-8ba2-285200eb1418": [
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-0",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-00-at-0s.png",
+          "time": 0,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197250,
+          "contentHash": "2c0a1b01f72831854e9d0d49420f1cb45b64d8441789cf5696fbcebf9fe6e71a",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-1",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-01-at-3s.png",
+          "time": 3,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197254,
+          "contentHash": "359ce21adbabcd61ac1c157937ffa72358313946896ab85bc1fb5b1899918319",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-2",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-02-at-6s.png",
+          "time": 6,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197258,
+          "contentHash": "cc0774ddfe99a13c1d301cfc2b2daa958ad35cb8371c5979d839cab11c7e2ea9",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-3",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-03-at-9s.png",
+          "time": 9,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197262,
+          "contentHash": "6e11faf1675e448af6f1155dd4410de374dcb257a60671e925385109ec6c5d2a",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-4",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-04-at-11s.png",
+          "time": 11,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197266,
+          "contentHash": "ba9df6f656b9975946962f02e3ed52b360bbe35f14a983afcfee1f0e71c78a8a",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-5",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-05-at-15s.png",
+          "time": 15,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197270,
+          "contentHash": "3893e3cd7e99ccd44ce19e7c0ddbf0f4c8ecfe2700e709893af77a0f0ab87c60",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-6",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-06-at-19s.png",
+          "time": 19,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197274,
+          "contentHash": "b2bad771b377727cd97c688e04152f6c35cf484e521af1bd09eb3ac7be219341",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-7",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-07-at-22s.png",
+          "time": 22,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197278,
+          "contentHash": "b0efeca56fdc52f9acb7596f8087f1ca35250f65b7a42c40e0403718aa2e4d5f",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-8",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-08-at-24s.png",
+          "time": 24,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197281,
+          "contentHash": "e35447a424a6dd9af211e69d9ea9a319ab3dff5eda48de504ac97a5117cbabc0",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-9",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-09-at-27s.png",
+          "time": 27,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197285,
+          "contentHash": "2aad1b8706d41b4bdd54bf5d3acef4efe913127e99f1b4a21084a2d6f8fd79cf",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "8e2cb1ae-5ad5-4d7b-88c7-70d25c74b0a3-10",
+          "image": "G:\\My Apps\\Claude Workflow\\Video Gen\\AI Drama Generator\\projects\\doctor-in-time\\session-01\\greybox\\.hyperframes\\artifacts\\snapshots\\fea09c03-0cb4-4830-9b6b-3e4a9bbf6a6b\\frame-10-at-29.75s.png",
+          "time": 29.75,
+          "metadata": {
+            "width": 1920,
+            "height": 1080,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [],
+            "partial": false
+          },
+          "createdAt": 1797416197289,
+          "contentHash": "a200481c04fccf0299bce29ca40e9fde3ca09d9a57b60b18befdaab5d9cb6190",
+          "revision": "db9dd509-4772-4b1e-8ba2-285200eb1418",
+          "inputFingerprint": "12db94ead7f4057512483b1507e0a108ff86098ca057c28d15671a84f6464150",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}

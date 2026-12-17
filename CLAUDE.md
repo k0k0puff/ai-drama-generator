@@ -1,7 +1,7 @@
 # AI Drama Generator
 
 This project builds AI films using a 5-step workflow:
-**Three.js grey box → Higgsfield reference images → HappyWan video generation**
+**Three.js grey box → Higgsfield reference images → Kling video generation**
 
 Read `WORKFLOW.md` before doing anything. It is the authoritative guide.
 

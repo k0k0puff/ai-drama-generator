@@ -1,0 +1,845 @@
+cfacac0471c58955fd6b7f45b6fbaa76c9285808d5dee5cfe7ceaed3e4998acf
+<!DOCTYPE html>
+<html lang="en">
+<head><script data-hf-gsap-fallback>
+(function(){
+  var cdnBase="/api/vendor/npm/gsap@3.15.0/dist/";
+  var loaded={};
+  function loadFallback(file){
+    if(loaded[file])return loaded[file];
+    return loaded[file]=new Promise(function(ok,fail){
+      var s=document.createElement("script");
+      s.src=cdnBase+file;s.hfGsapFallback=true;s.onload=ok;s.onerror=fail;
+      document.head.appendChild(s);
+    });
+  }
+  document.addEventListener("error",function(e){
+    var t=e.target;
+    if(!t||t.tagName!=="SCRIPT"||!t.src||t.hfGsapFallback||(t.hasAttribute&&t.hasAttribute("data-hf-gsap-plugin")))return;
+    var m=t.src.match(/gsap[^/]*\/dist\/(.+\.js)/);
+    if(m)loadFallback(m[1]).catch(function(){
+      reportError(new Error("GSAP could not load from "+t.src+" or "+cdnBase+m[1]+", so this preview's animations will not play."));
+    });
+  },true);
+})();
+</script>
+<meta name="hyperframes-gsap-base-url" content="/api/vendor/npm"><meta name="hf-no-path-tween">
+<meta name="hyperframes-studio-preview"><script>(function(){var seen=window.__hfPreviewErrors=[],kinds=window.__hfPreviewErrorKinds=[],known={SyntaxError:1,TypeError:1,ReferenceError:1,RangeError:1},runtime="/api/runtime.js";
+addEventListener("error",function(e){var message=e.message||String(e);seen.push(message);
+var name,path="";
+try{name=e.error&&e.error.constructor&&e.error.constructor.name;var url=e.filename&&new URL(e.filename,window.location.href);if(url&&url.origin===window.location.origin)path=url.pathname}catch(_){}
+var kind={name:known[name]===1?name:"other",origin:!path?"unknown":path===runtime?"runtime":path.indexOf("/api/projects/")===0?"project":"studio"};kinds.push(kind);
+if(!document.querySelector('meta[name="hyperframes-preview-for-another-site"]'))try{parent.postMessage({source:"hf-preview",type:"preview-error",message:message,origin:kind.origin},"*")}catch(_){}});})();</script>
+<script data-hyperframes-preview-runtime="1" src="/api/runtime.js"></script>
+<base href="/api/projects/greybox/preview/">
+<script type="importmap">{"imports":{"/":"/api/projects/greybox/preview/","/api/projects/greybox/preview/":"/api/projects/greybox/preview/"}}</script><style data-hyperframes-text-rendering="true">html,body,*{text-rendering:geometricPrecision}</style><script data-hf-after-fonts-fallback="">document.addEventListener("DOMContentLoaded", function () {
+  if (window.__hfAfterFontsClaimed) return;
+  var T = "text/hf-after-fonts";
+  var all = [].slice.call(document.querySelectorAll('script[type="text/hf-after-fonts"], script[type="text/hf-after-fonts+module"]'));
+  if (!all.length) return;
+  console.warn("[hyperframes] the runtime has no web-font gate; composition scripts run without waiting for fonts");
+  var late = function (el) { return el.type !== T || el.matches('[defer][src], [defer][data-hf-inlined-src]'); };
+  var queue = all.filter(function (el) { return !late(el); }).concat(all.filter(late));
+  (function next() {
+    var el = queue.shift();
+    if (!el) return;
+    var s = document.createElement("script");
+    for (var i = 0; i < el.attributes.length; i++) s.setAttribute(el.attributes[i].name, el.attributes[i].value);
+    if (el.type === T) s.removeAttribute("type"); else s.type = "module";
+    s.async = el.hasAttribute("async");
+    s.text = el.text;
+    var waits = s.type !== "module" && s.hasAttribute("src") && !s.async && !s.noModule;
+    if (waits) { s.addEventListener("load", next); s.addEventListener("error", next); }
+    el.replaceWith(s);
+    if (!waits) next();
+  })();
+});
+//# sourceURL=hyperframes://after-fonts-fallback</script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=1920, height=1080">
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { margin: 0; width: 1920px; height: 1080px; overflow: hidden; background: #000; }
+    #root { width: 100%; height: 100%; }
+    canvas { display: block; }
+  </style>
+
+<meta name="hyperframes-project-signature" content="1d6d89d43d167caef36742f9">
+</head>
+<body>
+  <div data-hf-id="hf-j7pz" id="root" data-composition-id="main" data-start="0" data-duration="30" data-width="1920" data-height="1080">
+    <canvas data-hf-id="hf-5n1l" id="c" width="1920" height="1080"></canvas>
+  </div>
+  <script type="text/hf-after-fonts+module">
+    import * as THREE from 'https://cdn.jsdelivr.net/npm/three@0.187.0/build/three.module.js';
+
+    // ── COLOUR KEY ────────────────────────────────────────────────────────
+    // Doctor:    dark navy robe #1a2d4a | accent #4a7a9a | skin #d4956a
+    // Princess:  gold robe #e8c84a | accent #f0da70 | glow skin #efc090
+    // Maids:     forest green #3a7a3a | accent #5aaa5a | skin #d4956a
+    // Guards:    dark grey armour #2a2a2a | gold trim #8b7232 | skin #d4956a
+    // Room:      cream walls #e8dfc0 | dark stone floor #3a3530
+    // Bed:       near-black frame #3d1f00 | crimson bedding #8b1a1a | gold curtain #c8a030
+    // Pillars:   red lacquer #8b1a06
+    // Corridor:  ochre walls #d0c090 | stone floor #504840
+    // ─────────────────────────────────────────────────────────────────────
+
+    const W = 1920, H = 1080;
+    const renderer = new THREE.WebGLRenderer({
+      canvas: document.getElementById('c'), antialias: true
+    });
+    renderer.setSize(W, H, false);
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0xc8d4b0); // overcast pale sky (corridor end)
+
+    // ── LIGHTS ────────────────────────────────────────────────────────────
+    scene.add(new THREE.AmbientLight(0xfff8e8, 1.4));
+    const keyLight = new THREE.DirectionalLight(0xfff0cc, 0.9);
+    keyLight.position.set(1, 6, 2); scene.add(keyLight);
+    const winLightL = new THREE.DirectionalLight(0xfff8e0, 1.6);
+    winLightL.position.set(-8, 3, 0); scene.add(winLightL);
+    const winLightR = new THREE.DirectionalLight(0xfff8e0, 1.0);
+    winLightR.position.set(8, 3, 0); scene.add(winLightR);
+    // Princess glow — PointLight at bed, animated in renderAt
+    const princessGlow = new THREE.PointLight(0xffcc66, 0, 9);
+    princessGlow.position.set(0, 1.6, 2.0); scene.add(princessGlow);
+
+    // ── MATERIALS ─────────────────────────────────────────────────────────
+    const M = {
+      wall:       new THREE.MeshLambertMaterial({ color: 0xe8dfc0 }),
+      floor:      new THREE.MeshLambertMaterial({ color: 0x3a3530 }),
+      ceiling:    new THREE.MeshLambertMaterial({ color: 0x8899aa }),
+      door:       new THREE.MeshLambertMaterial({ color: 0x4a2d0a }),
+      bedFrame:   new THREE.MeshLambertMaterial({ color: 0x3d1f00 }),
+      bedding:    new THREE.MeshLambertMaterial({ color: 0x8b1a1a }),
+      bedCurtain: new THREE.MeshLambertMaterial({ color: 0xc8a030 }),
+      pillow:     new THREE.MeshLambertMaterial({ color: 0xf0ede0 }),
+      skin:       new THREE.MeshLambertMaterial({ color: 0xd4956a }),
+      glowSkin:   new THREE.MeshLambertMaterial({
+                    color: 0xefc090, emissive: 0xffaa44, emissiveIntensity: 0.0
+                  }),
+      hair:       new THREE.MeshLambertMaterial({ color: 0x150800 }),
+      corrWall:   new THREE.MeshLambertMaterial({ color: 0xd0c090 }),
+      corrFlr:    new THREE.MeshLambertMaterial({ color: 0x504840 }),
+      pillar:     new THREE.MeshLambertMaterial({ color: 0x8b1a06 }),
+      win:        new THREE.MeshLambertMaterial({
+                    color: 0xe8dfa0, emissive: 0xffeeaa, emissiveIntensity: 0.3
+                  }),
+      winFrame:   new THREE.MeshLambertMaterial({ color: 0x8b1a06 }),
+      wood:       new THREE.MeshLambertMaterial({ color: 0x6b3d1e }),
+      spear:      new THREE.MeshLambertMaterial({ color: 0x888070 }),
+    };
+
+    // ── HELPERS ───────────────────────────────────────────────────────────
+    const lerp   = (a, b, t) => a + (b - a) * t;
+    const c01    = v => Math.max(0, Math.min(1, v));
+    const smooth = t => t * t * (3 - 2 * t);
+
+    function box(w, h, d, mat, px, py, pz) {
+      const m = new THREE.Mesh(new THREE.BoxGeometry(w, h, d), mat);
+      m.position.set(px, py, pz); scene.add(m); return m;
+    }
+    function plane(w, d, mat, px, py, pz, rx = 0, ry = 0) {
+      const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d), mat);
+      m.position.set(px, py, pz); m.rotation.x = rx; m.rotation.y = ry;
+      scene.add(m); return m;
+    }
+
+    // ── makeCharacter ─────────────────────────────────────────────────────
+    // Full joint hierarchy per template: root → hips → spine1 → spine2 →
+    // shoulders → elbows → wrists; hips → hipJoints → knees → ankles;
+    // spine2 → neck → head (jaw, brows, eyes, mouthGroup)
+    // Returns { root, hips, spine1, spine2, neck, head, jaw, mouthGroup }
+    function makeCharacter(config) {
+      const {
+        height     = 1.75,
+        topMat,
+        bottomMat,
+        skinMat,
+        hairMat,
+        accentMat,
+        expression = 'neutral',
+      } = config;
+      const s = height / 1.75;
+
+      // ROOT — feet at y=0
+      const root = new THREE.Group();
+
+      // Shoes
+      [-1, 1].forEach(side => {
+        const shoe = new THREE.Mesh(
+          new THREE.BoxGeometry(0.13*s, 0.07*s, 0.24*s), hairMat
+        );
+        shoe.position.set(side * 0.12*s, 0.035*s, 0.02*s);
+        root.add(shoe);
+      });
+
+      // HIPS
+      const hips = new THREE.Group();
+      hips.position.set(0, 0.52*s, 0);
+      root.add(hips);
+
+      const pelvisMesh = new THREE.Mesh(
+        new THREE.BoxGeometry(0.28*s, 0.14*s, 0.18*s), bottomMat
+      );
+      hips.add(pelvisMesh);
+
+      // Hip joints + legs
+      [-1, 1].forEach(side => {
+        const hipJoint = new THREE.Group();
+        hipJoint.position.set(side * 0.11*s, 0, 0);
+        hips.add(hipJoint);
+
+        const thigh = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.09*s, 0.08*s, 0.40*s), bottomMat
+        );
+        thigh.position.y = -0.20*s;
+        hipJoint.add(thigh);
+
+        const knee = new THREE.Group();
+        knee.position.y = -0.42*s;
+        hipJoint.add(knee);
+
+        const shin = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.07*s, 0.065*s, 0.38*s), bottomMat
+        );
+        shin.position.y = -0.19*s;
+        knee.add(shin);
+
+        const ankle = new THREE.Group();
+        ankle.position.y = -0.40*s;
+        knee.add(ankle);
+      });
+
+      // SPINE 1 (waist)
+      const spine1 = new THREE.Group();
+      spine1.position.set(0, 0.20*s, 0);
+      hips.add(spine1);
+
+      const waistMesh = new THREE.Mesh(
+        new THREE.BoxGeometry(0.30*s, 0.18*s, 0.20*s), topMat
+      );
+      spine1.add(waistMesh);
+
+      // SPINE 2 (chest)
+      const spine2 = new THREE.Group();
+      spine2.position.set(0, 0.22*s, 0);
+      spine1.add(spine2);
+
+      const torsoMesh = new THREE.Mesh(
+        new THREE.BoxGeometry(0.40*s, 0.30*s, 0.22*s), topMat
+      );
+      torsoMesh.position.y = 0.08*s;
+      spine2.add(torsoMesh);
+
+      if (accentMat) {
+        const collar = new THREE.Mesh(
+          new THREE.BoxGeometry(0.42*s, 0.07*s, 0.24*s), accentMat
+        );
+        collar.position.set(0, 0.24*s, 0);
+        spine2.add(collar);
+      }
+
+      // SHOULDERS + ARMS
+      [-1, 1].forEach(side => {
+        const shoulder = new THREE.Group();
+        shoulder.position.set(side * 0.24*s, 0.16*s, 0);
+        spine2.add(shoulder);
+
+        const upperArm = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.07*s, 0.065*s, 0.34*s), topMat
+        );
+        upperArm.position.y = -0.17*s;
+        shoulder.add(upperArm);
+
+        const elbow = new THREE.Group();
+        elbow.position.y = -0.36*s;
+        shoulder.add(elbow);
+
+        const forearm = new THREE.Mesh(
+          new THREE.CylinderGeometry(0.06*s, 0.055*s, 0.30*s), topMat
+        );
+        forearm.position.y = -0.15*s;
+        elbow.add(forearm);
+
+        if (accentMat) {
+          const sleeveEnd = new THREE.Mesh(
+            new THREE.CylinderGeometry(0.065*s, 0.065*s, 0.04*s), accentMat
+          );
+          sleeveEnd.position.y = -0.30*s;
+          elbow.add(sleeveEnd);
+        }
+
+        const wrist = new THREE.Group();
+        wrist.position.y = -0.32*s;
+        elbow.add(wrist);
+
+        const hand = new THREE.Mesh(
+          new THREE.SphereGeometry(0.065*s, 8, 6), skinMat
+        );
+        hand.position.y = -0.04*s;
+        wrist.add(hand);
+
+        shoulder.rotation.z = side * 0.08;
+      });
+
+      // NECK
+      const neck = new THREE.Group();
+      neck.position.set(0, 0.28*s, 0);
+      spine2.add(neck);
+
+      const neckMesh = new THREE.Mesh(
+        new THREE.CylinderGeometry(0.07*s, 0.08*s, 0.13*s), skinMat
+      );
+      neckMesh.position.y = 0.065*s;
+      neck.add(neckMesh);
+
+      // HEAD
+      const head = new THREE.Group();
+      head.position.set(0, 0.16*s, 0);
+      neck.add(head);
+
+      // Skull — oval, slightly taller than wide
+      const skullMesh = new THREE.Mesh(
+        new THREE.SphereGeometry(0.19*s, 20, 14), skinMat
+      );
+      skullMesh.scale.y = 1.15;
+      skullMesh.position.set(0, 0.14*s, 0);
+      head.add(skullMesh);
+
+      // Jaw (pivot at rear-lower face; jaw.rotation.x opens chin downward)
+      const jaw = new THREE.Group();
+      jaw.position.set(0, 0.06*s, 0.10*s);
+      head.add(jaw);
+      const chinMesh = new THREE.Mesh(
+        new THREE.BoxGeometry(0.14*s, 0.07*s, 0.14*s), skinMat
+      );
+      chinMesh.position.set(0, 0, 0.04*s);
+      jaw.add(chinMesh);
+
+      // Hair cap + back mass
+      const hairCap = new THREE.Mesh(
+        new THREE.SphereGeometry(0.20*s, 14, 10), hairMat
+      );
+      hairCap.scale.set(1, 0.70, 1);
+      hairCap.position.set(0, 0.22*s, -0.02*s);
+      head.add(hairCap);
+      const hairBack = new THREE.Mesh(
+        new THREE.SphereGeometry(0.15*s, 10, 8), hairMat
+      );
+      hairBack.position.set(0, 0.10*s, -0.17*s);
+      head.add(hairBack);
+
+      // Brow groups (pivot at inner brow corner)
+      [-1, 1].forEach(side => {
+        const brow = new THREE.Group();
+        brow.position.set(side * 0.03*s, 0.21*s, 0.17*s);
+        head.add(brow);
+        const browMesh = new THREE.Mesh(
+          new THREE.BoxGeometry(0.08*s, 0.025*s, 0.025*s), hairMat
+        );
+        browMesh.position.set(side * 0.04*s, 0, 0);
+        brow.add(browMesh);
+      });
+
+      // Eyes — white sphere + dark disc pupil
+      [-1, 1].forEach(side => {
+        const eyeWhite = new THREE.Mesh(
+          new THREE.SphereGeometry(0.038*s, 16, 12),
+          new THREE.MeshLambertMaterial({ color: 0xffffff })
+        );
+        eyeWhite.position.set(side * 0.07*s, 0.17*s, 0.17*s);
+        head.add(eyeWhite);
+        const pupil = new THREE.Mesh(
+          new THREE.CircleGeometry(0.022*s, 14),
+          new THREE.MeshLambertMaterial({ color: 0x080404 })
+        );
+        pupil.position.set(side * 0.07*s, 0.17*s, 0.207*s);
+        head.add(pupil);
+      });
+
+      // Mouth — swappable expression group
+      // Index 0: neutral | 1-5: smile | 6-10: frown | 11: shocked
+      const mouthGroup = new THREE.Group();
+      mouthGroup.position.set(0, 0.09*s, 0.187*s);
+      head.add(mouthGroup);
+
+      const mNeutral = new THREE.Mesh(
+        new THREE.BoxGeometry(0.08*s, 0.016*s, 0.01*s),
+        new THREE.MeshLambertMaterial({ color: 0x8b4040 })
+      );
+      mNeutral.visible = (expression === 'neutral');
+      mouthGroup.add(mNeutral); // [0]
+
+      for (let i = 0; i < 5; i++) { // [1-5] smile
+        const a = (i / 4 - 0.5) * 1.0;
+        const mb = new THREE.Mesh(
+          new THREE.BoxGeometry(0.018*s, 0.016*s, 0.01*s),
+          new THREE.MeshLambertMaterial({ color: 0x8b4040 })
+        );
+        mb.position.set(Math.sin(a) * 0.038*s, Math.cos(a) * 0.012*s - 0.012*s, 0);
+        mb.rotation.z = a;
+        mb.visible = (expression === 'smile');
+        mouthGroup.add(mb);
+      }
+
+      for (let i = 0; i < 5; i++) { // [6-10] frown
+        const a = (i / 4 - 0.5) * 1.0;
+        const mb = new THREE.Mesh(
+          new THREE.BoxGeometry(0.018*s, 0.016*s, 0.01*s),
+          new THREE.MeshLambertMaterial({ color: 0x8b4040 })
+        );
+        mb.position.set(Math.sin(a) * 0.038*s, -Math.cos(a) * 0.012*s + 0.012*s, 0);
+        mb.rotation.z = -a;
+        mb.visible = (expression === 'frown');
+        mouthGroup.add(mb);
+      }
+
+      const mShocked = new THREE.Mesh( // [11]
+        new THREE.TorusGeometry(0.028*s, 0.012*s, 6, 10),
+        new THREE.MeshLambertMaterial({ color: 0x1a0000 })
+      );
+      mShocked.visible = (expression === 'shocked');
+      mouthGroup.add(mShocked);
+
+      return { root, hips, spine1, spine2, neck, head, jaw, mouthGroup };
+    }
+
+    // ── ROOM (8 W × 7 D × 4.2 H) ─────────────────────────────────────────
+    // Floor centred at origin. Entrance wall at z=-3.5, back wall at z=3.5.
+    plane(8, 7,   M.floor,   0, 0,   0,  -Math.PI/2);
+    plane(8, 7,   M.ceiling, 0, 4.2, 0,   Math.PI/2);
+    plane(8, 4.2, M.wall,    0, 2.1, 3.5);               // back wall
+    plane(7, 4.2, M.wall,   -4, 2.1, 0, 0,  Math.PI/2); // left wall
+    plane(7, 4.2, M.wall,    4, 2.1, 0, 0, -Math.PI/2); // right wall
+
+    // Entrance wall panels (door opening x=-1.5→+1.5, h=0→3.0)
+    box(2.5, 4.2, 0.2, M.wall, -2.75, 2.1, -3.5); // left panel
+    box(2.5, 4.2, 0.2, M.wall,  2.75, 2.1, -3.5); // right panel
+    box(3.0, 1.2, 0.2, M.wall,  0,    3.6, -3.5); // transom above door
+
+    // ── LATTICE WINDOWS on side walls ────────────────────────────────────
+    [-2.0, 0.0, 2.0].forEach(wz => {
+      const wL = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 2.0), M.win);
+      wL.rotation.y = Math.PI/2; wL.position.set(-3.96, 2.1, wz); scene.add(wL);
+      const fL = new THREE.Mesh(new THREE.BoxGeometry(0.08, 2.1, 1.6), M.winFrame);
+      fL.position.set(-3.9, 2.1, wz); scene.add(fL);
+
+      const wR = new THREE.Mesh(new THREE.PlaneGeometry(1.5, 2.0), M.win);
+      wR.rotation.y = -Math.PI/2; wR.position.set(3.96, 2.1, wz); scene.add(wR);
+      const fR = new THREE.Mesh(new THREE.BoxGeometry(0.08, 2.1, 1.6), M.winFrame);
+      fR.position.set(3.9, 2.1, wz); scene.add(fR);
+    });
+
+    // ── RED LACQUER PILLARS ───────────────────────────────────────────────
+    [[-3.6, -2.8], [3.6, -2.8], [-3.6, 2.8], [3.6, 2.8]].forEach(([x, z]) => {
+      const p = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 4.2), M.pillar);
+      p.position.set(x, 2.1, z); scene.add(p);
+    });
+    // Door frame pillars
+    const fpL = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 4.2), M.pillar);
+    fpL.position.set(-1.5, 2.1, -3.5); scene.add(fpL);
+    const fpR = new THREE.Mesh(new THREE.CylinderGeometry(0.12, 0.12, 4.2), M.pillar);
+    fpR.position.set(1.5, 2.1, -3.5); scene.add(fpR);
+
+    // Hanging lanterns
+    [[-1.5, 3.8, -0.5], [1.5, 3.8, -0.5], [0, 3.8, 2.5]].forEach(([x, y, z]) => {
+      const body = new THREE.Mesh(new THREE.CylinderGeometry(0.14, 0.14, 0.4, 8), M.pillar);
+      body.position.set(x, y, z); scene.add(body);
+      const cord = new THREE.Mesh(new THREE.CylinderGeometry(0.015, 0.015, 0.5), M.hair);
+      cord.position.set(x, y + 0.45, z); scene.add(cord);
+    });
+
+    // ── CORRIDOR (extends z=-3.5 → z=-9.5) ───────────────────────────────
+    plane(8, 6,   M.corrFlr,  0, 0,   -6.5, -Math.PI/2);
+    plane(8, 4.2, M.corrWall, 0, 2.1, -9.5);           // far wall
+    plane(8, 4.2, M.ceiling,  0, 4.2, -6.5,  Math.PI/2);
+    plane(6, 4.2, M.corrWall, -4, 2.1, -6.5, 0,  Math.PI/2);
+    plane(6, 4.2, M.corrWall,  4, 2.1, -6.5, 0, -Math.PI/2);
+
+    // ── DOUBLE DOORS (hinge at pillar, swing OUTWARD into corridor) ───────
+    // Left door: hinge at x=-1.5, panel extends +x.
+    // Outward (into corridor, -z): rotation.y negative → free edge sweeps to -z.
+    const doorL = new THREE.Group();
+    doorL.position.set(-1.5, 1.5, -3.46);
+    const dlMesh = new THREE.Mesh(new THREE.BoxGeometry(1.5, 3.0, 0.1), M.door);
+    dlMesh.position.x = 0.75; doorL.add(dlMesh);
+    const dlV = new THREE.Mesh(new THREE.BoxGeometry(0.07, 2.6, 0.08), M.door);
+    dlV.position.set(0.65, 0, 0.1); dlMesh.add(dlV);
+    [-0.6, 0.6].forEach(y => {
+      const dh = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.07, 0.08), M.door);
+      dh.position.set(0.0, y, 0.1); dlMesh.add(dh);
+    });
+    // Handle
+    const dlHandle = new THREE.Mesh(
+      new THREE.SphereGeometry(0.04, 8, 6),
+      new THREE.MeshLambertMaterial({ color: 0xb8860b })
+    );
+    dlHandle.position.set(1.35, 0, 0.1); doorL.add(dlHandle);
+    scene.add(doorL);
+
+    // Right door: hinge at x=+1.5, panel extends -x.
+    // Outward (into corridor, -z): rotation.y positive → free edge sweeps to -z.
+    const doorR = new THREE.Group();
+    doorR.position.set(1.5, 1.5, -3.46);
+    const drMesh = new THREE.Mesh(new THREE.BoxGeometry(1.5, 3.0, 0.1), M.door);
+    drMesh.position.x = -0.75; doorR.add(drMesh);
+    const drV = new THREE.Mesh(new THREE.BoxGeometry(0.07, 2.6, 0.08), M.door);
+    drV.position.set(-0.65, 0, 0.1); drMesh.add(drV);
+    [-0.6, 0.6].forEach(y => {
+      const dh = new THREE.Mesh(new THREE.BoxGeometry(1.1, 0.07, 0.08), M.door);
+      dh.position.set(0.0, y, 0.1); drMesh.add(dh);
+    });
+    const drHandle = new THREE.Mesh(
+      new THREE.SphereGeometry(0.04, 8, 6),
+      new THREE.MeshLambertMaterial({ color: 0xb8860b })
+    );
+    drHandle.position.set(-1.35, 0, 0.1); doorR.add(drHandle);
+    scene.add(doorR);
+
+    // ── CANOPY BED (centred at z=2.8) ────────────────────────────────────
+    const bed = new THREE.Group();
+    bed.position.set(0, 0, 2.8); scene.add(bed);
+
+    // Platform (thick, solid base)
+    const bedPlatf = new THREE.Mesh(new THREE.BoxGeometry(2.4, 0.36, 2.2), M.bedFrame);
+    bedPlatf.position.y = 0.18; bed.add(bedPlatf);
+    // Mattress
+    const mattress = new THREE.Mesh(new THREE.BoxGeometry(2.1, 0.20, 2.0), M.bedding);
+    mattress.position.y = 0.46; bed.add(mattress);
+    // Pillow (at headboard end, local +z = world z≈3.6)
+    const pillow = new THREE.Mesh(new THREE.BoxGeometry(1.4, 0.10, 0.44), M.pillow);
+    pillow.position.set(0, 0.58, 0.8); bed.add(pillow);
+    // Headboard
+    const headboard = new THREE.Mesh(new THREE.BoxGeometry(2.4, 1.2, 0.14), M.bedFrame);
+    headboard.position.set(0, 0.9, 1.0); bed.add(headboard);
+    // Footboard (local z=-1.0 = world z=1.8) — hides princess legs, frames seated body
+    const footboard = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.65, 0.1), M.bedFrame);
+    footboard.position.set(0, 0.325, -1.0); bed.add(footboard);
+    // Canopy posts
+    [[-1.0, -0.9], [1.0, -0.9], [-1.0, 0.9], [1.0, 0.9]].forEach(([x, z]) => {
+      const post = new THREE.Mesh(new THREE.CylinderGeometry(0.07, 0.07, 2.6), M.bedFrame);
+      post.position.set(x, 1.5, z); bed.add(post);
+    });
+    const canopyTop = new THREE.Mesh(new THREE.BoxGeometry(2.3, 0.1, 2.0), M.bedFrame);
+    canopyTop.position.set(0, 2.8, 0); bed.add(canopyTop);
+    // Side curtains
+    [[-1.0, 0], [1.0, 0]].forEach(([x]) => {
+      const curt = new THREE.Mesh(new THREE.BoxGeometry(0.05, 2.1, 1.9), M.bedCurtain);
+      curt.position.set(x, 1.65, 0); bed.add(curt);
+    });
+    // Back curtain
+    const backCurt = new THREE.Mesh(new THREE.BoxGeometry(2.0, 2.1, 0.05), M.bedCurtain);
+    backCurt.position.set(0, 1.65, 0.9); bed.add(backCurt);
+    // Front valance (tied-back top rail)
+    const valance = new THREE.Mesh(new THREE.BoxGeometry(2.0, 0.08, 0.06), M.bedCurtain);
+    valance.position.set(0, 2.74, -0.9); bed.add(valance);
+
+    // ── SIDE TABLE with CANDLE (left of bed) ─────────────────────────────
+    // Table: world x=-1.9, y=0, z=1.9. Clearance: bed left edge at x=-1.2;
+    // table half-width=0.3; char half-width N/A; gap = 1.9-0.3-1.2 = 0.4 m ✓
+    const sideTableG = new THREE.Group();
+    const stTop = new THREE.Mesh(new THREE.BoxGeometry(0.6, 0.05, 0.4), M.wood);
+    stTop.position.y = 0.72; sideTableG.add(stTop);
+    [[0.25, 0.17], [0.25, -0.17], [-0.25, 0.17], [-0.25, -0.17]].forEach(([lx, lz]) => {
+      const leg = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 0.72), M.wood);
+      leg.position.set(lx, 0.36, lz); sideTableG.add(leg);
+    });
+    // Candle on table
+    const candleBody = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.025, 0.025, 0.22, 10),
+      new THREE.MeshLambertMaterial({ color: 0xf5f0e0 })
+    );
+    candleBody.position.set(0, 0.11 + 0.75, 0); sideTableG.add(candleBody);
+    const candleFlame = new THREE.Mesh(
+      new THREE.ConeGeometry(0.015, 0.045, 7),
+      new THREE.MeshLambertMaterial({ color: 0xff8800, emissive: 0xff6600, emissiveIntensity: 1.5 })
+    );
+    candleFlame.position.set(0, 0.245 + 0.75, 0); sideTableG.add(candleFlame);
+    sideTableG.position.set(-1.9, 0, 1.9);
+    scene.add(sideTableG);
+
+    // ── BUILD CHARACTERS ──────────────────────────────────────────────────
+
+    // DOCTOR (1.75 m) — dark navy court robes
+    const doctorChar = makeCharacter({
+      height:    1.75,
+      topMat:    new THREE.MeshLambertMaterial({ color: 0x1a2d4a }),
+      bottomMat: new THREE.MeshLambertMaterial({ color: 0x0d1a2e }),
+      skinMat:   M.skin,
+      hairMat:   M.hair,
+      accentMat: new THREE.MeshLambertMaterial({ color: 0x4a7a9a }),
+      expression: 'neutral',
+    });
+    // Starts at doorway threshold, faces into room (+z)
+    doctorChar.root.position.set(0, 0, -3.9);
+    doctorChar.root.rotation.y = 0;
+    scene.add(doctorChar.root);
+
+    // PRINCESS (1.62 m) — gold robes, seated on bed mattress
+    // root.y = 0.46 places feet at mattress surface; lower body hidden by footboard
+    const princessChar = makeCharacter({
+      height:    1.62,
+      topMat:    new THREE.MeshLambertMaterial({ color: 0xe8c84a }),
+      bottomMat: new THREE.MeshLambertMaterial({ color: 0xc8a020 }),
+      skinMat:   M.glowSkin,
+      hairMat:   M.hair,
+      accentMat: new THREE.MeshLambertMaterial({ color: 0xf0da70 }),
+      expression: 'neutral',
+    });
+    // Seated: feet at mattress level (y=0.46). Faces -z (toward door/camera).
+    // World z=2.0 is between footboard (world z=1.8) and headboard (world z=3.8).
+    princessChar.root.position.set(0, 0.46, 2.0);
+    princessChar.root.rotation.y = Math.PI;
+    scene.add(princessChar.root);
+
+    // MAIDS (1.60 m) — forest green robes
+    const maidTopMat = new THREE.MeshLambertMaterial({ color: 0x3a7a3a });
+    const maidBotMat = new THREE.MeshLambertMaterial({ color: 0x2a5a2a });
+    const maidAccMat = new THREE.MeshLambertMaterial({ color: 0x5aaa5a });
+
+    const maid1 = makeCharacter({
+      height: 1.6, topMat: maidTopMat, bottomMat: maidBotMat,
+      skinMat: M.skin, hairMat: M.hair, accentMat: maidAccMat,
+    });
+    // Start: flanking door in corridor, left side
+    maid1.root.position.set(-2.1, 0, -4.1);
+    maid1.root.rotation.y = -Math.PI / 2;
+    scene.add(maid1.root);
+
+    const maid2 = makeCharacter({
+      height: 1.6, topMat: maidTopMat, bottomMat: maidBotMat,
+      skinMat: M.skin, hairMat: M.hair, accentMat: maidAccMat,
+    });
+    // Start: flanking door in corridor, right side
+    maid2.root.position.set(2.1, 0, -4.1);
+    maid2.root.rotation.y = Math.PI / 2;
+    scene.add(maid2.root);
+
+    // GUARDS (1.85 m) — dark grey armour
+    const guardTopMat = new THREE.MeshLambertMaterial({ color: 0x2a2a2a });
+    const guardBotMat = new THREE.MeshLambertMaterial({ color: 0x1a1a1a });
+    const guardAccMat = new THREE.MeshLambertMaterial({ color: 0x8b7232 });
+
+    const guard1 = makeCharacter({
+      height: 1.85, topMat: guardTopMat, bottomMat: guardBotMat,
+      skinMat: M.skin, hairMat: M.hair, accentMat: guardAccMat,
+    });
+    guard1.root.position.set(-0.65, 0, -5.6);
+    guard1.root.rotation.y = 0; // faces +z (into room)
+    scene.add(guard1.root);
+
+    const guard2 = makeCharacter({
+      height: 1.85, topMat: guardTopMat, bottomMat: guardBotMat,
+      skinMat: M.skin, hairMat: M.hair, accentMat: guardAccMat,
+    });
+    guard2.root.position.set(0.65, 0, -5.6);
+    guard2.root.rotation.y = 0;
+    scene.add(guard2.root);
+
+    // Guard spears (held upright beside outer hip)
+    [guard1, guard2].forEach((g, i) => {
+      const spear = new THREE.Mesh(new THREE.CylinderGeometry(0.025, 0.025, 2.5), M.spear);
+      spear.position.set(i === 0 ? 0.32 : -0.32, 1.0, 0);
+      g.root.add(spear);
+    });
+
+    // ── CAMERA ────────────────────────────────────────────────────────────
+    const camera = new THREE.PerspectiveCamera(54, W / H, 0.1, 50);
+
+    // ── RENDER AT TIME t ──────────────────────────────────────────────────
+    // All shot boundaries from shot list (session-01.json):
+    // S01: 0–6s   S02: 6–11s   S03: 11–19s   S04: 19–24s   S05: 24–30s
+    function renderAt(t) {
+
+      // ── DOORS: swing OUTWARD (into corridor) during S01 (0→1s) ───────────
+      // doorL.rotation.y negative → free edge of left panel sweeps to -z (corridor)
+      // doorR.rotation.y positive → free edge of right panel sweeps to -z (corridor)
+      const dOpen = smooth(c01(t / 1.0));
+      doorL.rotation.y = -dOpen * Math.PI * 0.42;
+      doorR.rotation.y =  dOpen * Math.PI * 0.42;
+
+      // ── MAIDS ─────────────────────────────────────────────────────────────
+      // S01 (0–1s): step back and outward along corridor wall as doors open
+      // S01 rest + S02: flat against corridor wall, clearing doctor's close-up
+      // S03–S05: same wall position, stay still
+      if (t < 1.0) {
+        const ms = smooth(c01(t / 1.0));
+        // Maid 1 steps left-back; Maid 2 steps right-back
+        maid1.root.position.set(lerp(-0.9, -2.2, ms), 0, lerp(-4.1, -3.6, ms));
+        maid2.root.position.set(lerp( 0.9,  2.2, ms), 0, lerp(-4.1, -3.6, ms));
+        maid1.root.rotation.y = lerp(0, -Math.PI/2, ms);
+        maid2.root.rotation.y = lerp(Math.PI,  Math.PI/2, ms);
+      } else {
+        // Flanking pillars, back against corridor wall, facing in
+        maid1.root.position.set(-2.2, 0, -3.6); maid1.root.rotation.y = -Math.PI/2;
+        maid2.root.position.set( 2.2, 0, -3.6); maid2.root.rotation.y =  Math.PI/2;
+      }
+
+      // ── DOCTOR ────────────────────────────────────────────────────────────
+      if (t < 6.0) {
+        // S01: standing at threshold, neutral — composure before seeing princess
+        doctorChar.root.position.set(0, 0, -3.9);
+        doctorChar.root.rotation.y = 0;
+        doctorChar.head.rotation.x = 0.1; // chin slightly down (formal entry)
+        doctorChar.head.rotation.y = 0;
+        doctorChar.jaw.rotation.x  = 0;
+        doctorChar.mouthGroup.children.forEach(m => m.visible = false);
+        doctorChar.mouthGroup.children[0].visible = true; // neutral
+
+      } else if (t < 11.0) {
+        // S02: face close-up — shock registers as he sees the princess glowing
+        doctorChar.root.position.set(0, 0, -3.9);
+        doctorChar.root.rotation.y = 0;
+        const prog = smooth(c01((t - 6.0) / 1.2));
+        doctorChar.head.rotation.x = lerp(0.1, -0.22, prog); // head lifts (surprise)
+        doctorChar.head.rotation.y = 0;
+        doctorChar.jaw.rotation.x  = lerp(0, 0.18, prog);    // jaw drops
+        doctorChar.mouthGroup.children.forEach(m => m.visible = false);
+        // Switch to shocked expression at peak
+        if (prog > 0.5) {
+          doctorChar.mouthGroup.children[11].visible = true; // shocked torus
+        } else {
+          doctorChar.mouthGroup.children[0].visible = true;  // mid-transition
+        }
+
+      } else if (t < 19.0) {
+        // S03: POV — doctor stays at threshold, staring
+        doctorChar.root.position.set(0, 0, -3.9);
+        doctorChar.root.rotation.y = 0;
+        doctorChar.head.rotation.x = -0.18;
+        doctorChar.head.rotation.y = 0;
+        doctorChar.jaw.rotation.x  = 0.14;
+        doctorChar.mouthGroup.children.forEach(m => m.visible = false);
+        doctorChar.mouthGroup.children[11].visible = true;
+
+      } else if (t < 24.0) {
+        // S04: hesitation — a half-step forward then back
+        const hes = smooth(c01((t - 19.0) / 2.5)) * smooth(c01((24.0 - t) / 2.0)) * 0.14;
+        doctorChar.root.position.set(0, 0, -3.9 + hes);
+        doctorChar.root.rotation.y = 0;
+        // Chin drops slightly during hesitation (downward thought)
+        doctorChar.head.rotation.x = lerp(-0.18, 0.05, smooth(c01((t - 19.0) / 5.0)));
+        doctorChar.head.rotation.y = 0;
+        doctorChar.jaw.rotation.x  = lerp(0.14, 0, smooth(c01((t - 19.0) / 3.0)));
+        doctorChar.mouthGroup.children.forEach(m => m.visible = false);
+        doctorChar.mouthGroup.children[0].visible = true; // neutral by hesitation
+
+      } else {
+        // S05 (24–30s): walks steadily into room, camera ahead of him
+        const wp = smooth(c01((t - 24.0) / 5.5));
+        const walkBob = Math.abs(Math.sin((t - 24.0) * Math.PI * 1.9)) * 0.034;
+        doctorChar.root.position.set(0, walkBob, lerp(-3.9, -1.0, wp));
+        doctorChar.root.rotation.y = 0;
+        doctorChar.head.rotation.x = 0;
+        doctorChar.head.rotation.y = 0;
+        doctorChar.jaw.rotation.x  = 0;
+        doctorChar.mouthGroup.children.forEach(m => m.visible = false);
+        doctorChar.mouthGroup.children[0].visible = true;
+      }
+
+      // ── PRINCESS ──────────────────────────────────────────────────────────
+      // Seated throughout; head turns toward camera during S03 zoom
+      princessChar.root.position.set(0, 0.46, 2.0);
+      princessChar.root.rotation.y = Math.PI;
+
+      if (t < 11.0) {
+        // Before being clearly revealed — looking slightly to side (feverish daze)
+        princessChar.head.rotation.y = 0.3;
+        princessChar.head.rotation.x = -0.1;
+      } else if (t < 14.0) {
+        // S03 start: head slowly turns toward approaching camera
+        const p = smooth(c01((t - 11.0) / 3.0));
+        princessChar.head.rotation.y = lerp(0.3, 0, p);
+        princessChar.head.rotation.x = lerp(-0.1, -0.15, p);
+      } else {
+        // Facing forward (toward door/camera), slightly elevated gaze (fever)
+        princessChar.head.rotation.y = 0;
+        princessChar.head.rotation.x = -0.15;
+      }
+
+      // ── PRINCESS GLOW ─────────────────────────────────────────────────────
+      // Builds through S03 (11–19s), holds at full through S04 and S05
+      let glow = 0;
+      if (t >= 11.0 && t < 19.0) {
+        glow = smooth(c01((t - 11.0) / 7.0));
+      } else if (t >= 19.0) {
+        glow = 1.0;
+      }
+      M.glowSkin.emissiveIntensity = glow * 0.55;
+      princessGlow.intensity = glow * 1.9;
+
+      // ── CAMERA PER SHOT ───────────────────────────────────────────────────
+      let px, py, pz, tx, ty, tz, fov;
+
+      if (t < 6.0) {
+        // S01 (0–6s): Inside bedroom, 35mm locked off, wide room interior
+        // Looking at entrance wall (z=-3.5) from mid-room
+        fov = 54;
+        px = 0;   py = 1.60; pz = 1.5;
+        tx = 0;   ty = 1.40; tz = -3.5;
+
+      } else if (t < 11.0) {
+        // S02 (6–11s): Near doorway inside room, tight 85mm portrait on doctor's face
+        // Camera at z=-1.5 (inside room), looking back at doctor at z=-3.9
+        // Doctor faces +z so face is visible from camera at higher z
+        fov = 28;
+        const push = smooth(c01((t - 6.0) / 5.0)) * 0.35;
+        px = 0.0; py = 1.72; pz = -1.5 - push; // slight push toward doctor
+        tx = 0;   ty = 1.76; tz = -3.9;         // doctor's eye-level
+
+      } else if (t < 19.0) {
+        // S03 (11–19s): Doctor's POV — slow push from doorway threshold to princess
+        // 11–17s: push in with 50mm; 17–19s: tighten to face
+        if (t < 17.0) {
+          const prog = smooth(c01((t - 11.0) / 6.0));
+          fov = lerp(50, 38, prog);
+          px = 0;   py = lerp(1.72, 1.65, prog); pz = lerp(-3.4, -0.2, prog);
+          tx = 0;   ty = lerp(1.65, 1.60, prog); tz = 2.0;
+        } else {
+          const prog = smooth(c01((t - 17.0) / 2.0));
+          fov = lerp(38, 24, prog);
+          px = 0;   py = lerp(1.65, 1.60, prog); pz = lerp(-0.2, 0.4, prog);
+          tx = 0;   ty = 1.60;                   tz = 2.0;
+        }
+
+      } else if (t < 24.0) {
+        // S04 (19–24s): Inside room, 50mm medium shot facing doorway
+        // Slight offset right to frame doctor in doorway with guards visible
+        fov = 40;
+        px = 0.9; py = 1.60; pz = 0.5;
+        tx = 0;   ty = 1.55; tz = -3.9;
+
+      } else {
+        // S05 (24–30s): Inside room, 35mm — camera pulls back ahead of walking doctor
+        const prog = smooth(c01((t - 24.0) / 6.0));
+        fov = 40;
+        // Camera retreats from z=0.5 to z=2.0 (always ahead of doctor)
+        px = 0;  py = 1.40; pz = lerp(0.5, 2.0, prog);
+        // Doctor's current world z
+        const docZ = lerp(-3.9, -1.0, smooth(c01((t - 24.0) / 5.5)));
+        tx = 0;  ty = 1.20; tz = docZ;
+      }
+
+      camera.fov = fov;
+      camera.updateProjectionMatrix();
+      camera.position.set(px, py, pz);
+      camera.lookAt(tx, ty, tz);
+      renderer.render(scene, camera);
+    }
+
+    // ── GSAP TIMELINE (30 s — drives HyperFrames render) ─────────────────
+    const tl = gsap.timeline({ paused: true });
+    tl.to({}, { duration: 30 });
+    window.__timelines = window.__timelines || {};
+    window.__timelines['main'] = tl;
+    tl.seek(0);
+
+    // ── HF-SEEK (HyperFrames calls this to advance the composition) ───────
+    window.addEventListener('hf-seek', e => { renderAt(e.detail.time); });
+    renderAt(0);
+  </script>
+</body>
+</html>

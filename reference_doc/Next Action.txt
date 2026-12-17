@@ -1,0 +1,4 @@
+1. How to manage films and attachments for each project/video - Done
+
+2. Update the workflow with foyege's worklfow and prompt for humans
+G:\My Apps\Claude Workflow\Video Gen\AI Drama Generator\reference_doc\How Foyege Made the Viral AI Draconia Malfoy Series. The Secret Behind the Magic.md
