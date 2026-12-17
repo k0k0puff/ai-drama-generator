@@ -2,6 +2,8 @@
 
 Builds one prompt per shot from the grey box + reference images.
 
+> **Show, don't tell.** Eye movements, jaw muscles, and held breath communicate more than words. Plan shots so the AI carries the emotion through micro-expression — not through dialogue delivery.
+
 ---
 
 ## Prompt (ask Claude to write the Kling prompts)
@@ -29,11 +31,42 @@ Then tell me the total draft cost (number of shots × clip price) and wait for m
 
 ```
 SHOT [N] — [start]s to [end]s
-Positive: [camera move]. [what happens]. [look: lighting, texture, weight]
-Negative: grey box shapes, reference backdrop, duplicate characters, text, logos
+Positive: [camera move]. [what happens]. [performance]. [skin + light]. [look: continuity]
+Negative: grey box shapes, reference backdrop, duplicate characters, text, logos, overacting, direct camera stare
 Camera: [Kling motion keyword]
-Reference: refs/[filename]
+Reference: refs/[filename]  ← use expression sheet for emotion shots
 Duration: [5s or 10s]
+```
+
+### The five positive prompt blocks (in order)
+
+1. **Camera move** — name it first: "Static locked shot." / "Slow push in."
+2. **Action** — what physically happens in the scene
+3. **Performance block** — how the character delivers the emotion (see below)
+4. **Skin + light block** — paste from step 3 skin/light blocks
+5. **Continuity** — same age, hair colour, skin, clothing as character sheet
+
+### Performance block (copy and adapt per shot)
+
+Write this for any shot showing a human face:
+
+```
+[Character] does not look at the camera. Emotion shown through restraint: [choose from —
+jaw tightens / swallows / looks away / bites lower lip / eyes drop / breath held /
+blinks once slowly / slight head tilt / finger curls]. No overacting.
+Dialogue (if any) overlaps the previous line by 0.1–0.3 seconds.
+Reference expression: refs/[character-name]-expressions.jpg ([emotion label]).
+```
+
+### Shot timeline block (for dialogue or multi-beat shots)
+
+Add this after the performance block when a shot has more than one emotional moment:
+
+```
+Timeline:
+0.00s–[X]s: [character] [starting posture/position]. Camera [position].
+[X]s–[Y]s: [action or line]. [micro-detail — jaw tenses, eyes drop, shoulder drops].
+[Y]s–end: [reaction or held expression].
 ```
 
 ---
